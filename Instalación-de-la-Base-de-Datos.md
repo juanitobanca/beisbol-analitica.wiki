@@ -7,7 +7,7 @@ Para instalar la Base de Datos publica, es necesario contar dos cosas: MySQL y e
 ## <a id="install-database"></a>Instalación de la Base de Datos.
 
 Una vez que hayas instalado MySQL y descargado el fichero `dump.sql` estas listo para instalar la Base de Datos. Sigue las instrucciones en el apartado de su Sistema Operativo para llevar acabo la instalación:
-* [Instalación de la Base de Datos en Windows.]<a id="install-database-windows">
+* [Instalación de la Base de Datos en Windows.](#install-database-windows)
 * [Instalación de la Base de Datos en MacOS / Linux.](#install-database-macos-linux)
 
 ### <a id="install-database-windows"></a>Instalación de la Base de Datos en Windows.
