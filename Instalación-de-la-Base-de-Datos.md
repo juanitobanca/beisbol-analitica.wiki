@@ -20,6 +20,19 @@ mysql -uroot -pTuPassword
 ```
 CREATE USER 'juanito'@'localhost' IDENTIFIED BY 'banca';
 ```
+3. Cierra tu sesión de MySQL:
+```
+exit;
+```
+4. Entra a MySQL con el nuevo usuario que acabas de crear:
+```
+mysql -u juanito -pbanca
+```
+5. Crea la Base de Datos `baseball`:
+```
+CREATE DATABASE baseball;
+```
+
 
 
 
