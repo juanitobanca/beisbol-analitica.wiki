@@ -16,7 +16,7 @@ Una vez que hayas instalado MySQL y descargado el fichero `dump.sql` estas listo
 
 ### <a id="install-database-macos-linux"></a>Instalación de la Base de Datos en MacOS / Linux.
 
-1. Identifica la carpeta donde hayas descargado el fichero `dump.sql`. Abre una [Terminal](https://www.youtube.com/watch?v=iVTGhoCjGTI)( o en su defecto Línea de Comandos) ahi.
+1. Identifica la carpeta donde hayas descargado el fichero `dump.sql`. Abre una [Terminal](https://www.youtube.com/watch?v=iVTGhoCjGTI).
 2. Inicializa el Gestor de Base de Datos MySQL con el usuario `root`:
 ```
 mysql -uroot -pTuPassword
