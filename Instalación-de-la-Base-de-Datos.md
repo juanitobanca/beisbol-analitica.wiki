@@ -11,6 +11,7 @@ Una vez que hayas instalado MySQL y descargado el fichero `dump.sql` estas listo
 * [Instalación de la Base de Datos en MacOS / Linux.](#install-database-macos-linux)
 
 ### <a id="install-database-windows"></a>Instalación de la Base de Datos en Windows.
+
 [ PENDIENTE ] @junger92 a realizar.
 
 ### <a id="install-database-macos-linux"></a>Instalación de la Base de Datos en MacOS / Linux.
