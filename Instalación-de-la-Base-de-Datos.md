@@ -4,7 +4,7 @@
     1. Instalación de MySQL en Windows.
     2. Instalación de MySQL en MacOS.
     3. Instalación de MySQL en Linux.
-3. [Descargando `dump.sql`.](#download-dump)
+3. [Descarga de `dump.sql`.](#download-dump)
 4. [Instalación de la Base de Datos.](#install-database)
     1. [Instalación de la Base de Datos en Windows.](#install-database-windows)
     2. [Instalación de la Base de Datos en MacOS/Linux.](#install-database-macos-linux)
@@ -15,7 +15,7 @@ Para instalar la Base de Datos publica, es necesario contar dos cosas: MySQL y e
 
 ## <a id="install-mysql"></a>Instalación de MySQL.
 
-## <a id="download-dump"></a>Descargando `dump.sql`.
+## <a id="download-dump"></a>Descarga de `dump.sql`.
 
 El archivo `dump.sql` contiene dos cosas: Instrucciones y Datos. Los Datos son toda la información que el equipo de Béisbol Analítica ha recaudado para las Ligas Invernales y Mexicanas. Las instrucciones son básicamente secuencias de comandos que MySQL puede comprender a fin de organizar los datos. Para descargar el fichero `dump.sql` simplemente da click [aquí](https://github.com/andres-alvarado/beisbol-analitica/raw/main/data/dump/dump.sql).
 
