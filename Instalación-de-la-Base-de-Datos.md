@@ -8,7 +8,7 @@
 4. [Instalación de la Base de Datos.](#install-database)
     * [Instalación de la Base de Datos en Windows.](#install-database-windows)
     * [Instalación de la Base de Datos en MacOS/Linux.](#install-database-macos-linux)
-5. [Conectándose a la Base de Datos.](#connecting-database).
+5. [Conectándose a la Base de Datos.](#connecting-database)
 
 ## <a id="intro"></a>Introducción.
 El presente documente describe la serie de pasos que un usuario debe seguir a fin de instalar la Base de Datos pública, libre de costos y de código libre que proporciona el equipo de Béisbol Analítica. 
