@@ -7,9 +7,8 @@ Para instalar la Base de Datos publica, es necesario contar dos cosas: MySQL y e
     3. Instalación de MySQL en Linux.
 2. [Descargando `dump.sql`.](#download-dump)
 3. [Instalación de la Base de Datos.](#install-database)
-
-    1.[Instalación de la Base de Datos en Windows.](#install-database-windows)
-    2.[Instalación de la Base de Datos en MacOS/Linux.](#install-database-macos-linux)
+1.[Instalación de la Base de Datos en Windows.](#install-database-windows)
+2.[Instalación de la Base de Datos en MacOS/Linux.](#install-database-macos-linux)
 
 ## <a id="install-mysql"></a>Instalación de MySQL.
 
