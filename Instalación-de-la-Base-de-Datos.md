@@ -12,6 +12,7 @@
 6. Ejecutando Consultas.
 
 ## <a id="intro"></a>Introducción.
+El presente documente describe una serie de pasos que un usuario debe seguir a fin de instalar la Base de Datos pública, libre de costos y de código libre que proporciona el equipo de Béisbol Analítica. 
 
 ## <a id="install-mysql"></a>Instalación de MySQL.
 
