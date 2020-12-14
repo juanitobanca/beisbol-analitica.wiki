@@ -10,7 +10,18 @@ Una vez que hayas instalado MySQL y descargado el fichero `dump.sql` estas listo
 * [Instalación de la Base de Datos en Windows.]
 * [Instalación de la Base de Datos en MacOS / Linux.](#install-database-macos-linux)
 
-### <a id="install-database-macos-linux"></a>
+### <a id="install-database-macos-linux"></a>Instalación de la Base de Datos en MacOS / Linux.
+
+1. Abre una Terminal( Línea de Comandos ) e inicializa el Gestor de Base de Datos MySQL con el usuario `root`:
+```
+mysql -uroot -pTuPassword
+```
+2. Crea un nuevo usuario en MySQL:
+```
+CREATE USER 'juanito'@'localhost' IDENTIFIED BY 'banca';
+```
+
+
 
 
 
