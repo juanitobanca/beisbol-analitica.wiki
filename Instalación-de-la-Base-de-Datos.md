@@ -1,9 +1,9 @@
 ## Tabla de Contenido
 1. [Introducción.](#intro)
 2. [Instalación de MySQL.](#install-mysql)
-    1. Instalación de MySQL en Windows.
-    2. Instalación de MySQL en MacOS.
-    3. Instalación de MySQL en Linux.
+    1. [Instalación de MySQL en Windows.](#install-mysql-windows)
+    2. [Instalación de MySQL en MacOS.](#install-mysql-macos)
+    3. [Instalación de MySQL en Linux.](#install-mysql-linux)
 3. [Descarga de `dump.sql`.](#download-dump)
 4. [Instalación de la Base de Datos.](#install-database)
     1. [Instalación de la Base de Datos en Windows.](#install-database-windows)
@@ -15,6 +15,10 @@
 El presente documente describe la serie de pasos que un usuario debe seguir a fin de instalar la Base de Datos pública, libre de costos y de código libre que proporciona el equipo de Béisbol Analítica. 
 
 ## <a id="install-mysql"></a>Instalación de MySQL.
+### <a id="install-mysql-windows"></a>Instalación de la Base de Datos en Windows.
+### <a id="install-mysql-macos"></a>Instalación de la Base de Datos en MacOS.
+### <a id="install-mysql-linux"></a>Instalación de la Base de Datos en Linux.
+
 
 ## <a id="download-dump"></a>Descarga de `dump.sql`.
 
