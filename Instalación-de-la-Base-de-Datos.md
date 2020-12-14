@@ -4,6 +4,8 @@ Para instalar la Base de Datos publica, es necesario contar dos cosas: MySQL y e
 
 ## <a id="download-dump"></a>Descargando `dump.sql`.
 
+El archivo `dump.sql` contiene dos cosas: Instrucciones y Datos. Los Datos son toda la información que el equipo de Béisbol Analítica ha recaudado para las Ligas Invernales y Mexicanas. Las instrucciones son básicamente secuencias de comandos que MySQL puede comprender a fin de organizar los datos. Para descargar el fichero `dump.sql` simplemente da click en [aquí](https://github.com/andres-alvarado/beisbol-analitica/blob/main/data/dump/dump.sql) y después da click en descargar.
+
 ## <a id="install-database"></a>Instalación de la Base de Datos.
 
 Una vez que hayas instalado MySQL y descargado el fichero `dump.sql` estas listo para instalar la Base de Datos. Sigue las instrucciones en el apartado de su Sistema Operativo para llevar acabo la instalación:
