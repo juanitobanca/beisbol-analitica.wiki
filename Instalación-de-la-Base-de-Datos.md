@@ -35,13 +35,13 @@ CREATE DATABASE baseball;
 ```
 7. Ejecuta el archivo `dump.sql`:
 ```
-source dump.sql
+source dump.sql;
 ```
 8. Confirma que en tu pantalla no se muestre ningún error y que puedes ejecutar consultas:
 ```
 SELECT majorLeague, Count(1)
 FROM games
-GROUP BY 1
+GROUP BY 1;
 ```
 
 
