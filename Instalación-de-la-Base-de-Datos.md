@@ -1,14 +1,17 @@
-Para instalar la Base de Datos publica, es necesario contar dos cosas: MySQL y el archivo `dump.sql`. Para instalar MySQL dirígete a la sección de [Instalación de MySQL](#install-mysql). Para descargar el archivo `dump.sql` dirígete a la sección de [Descargando `dump.sql`](#download-dump). Una vez que hayas instalado el gestor de bases de datos y descargado el archivo `dump.sql`, dirígete a [Instalación de la Base de Datos](#install-database).
-
-# Tabla de Contenido
-1. [Instalación de MySQL.](#install-mysql)
+## Tabla de Contenido
+1. [Introducción.](#intro)
+2. [Instalación de MySQL.](#install-mysql)
     1. Instalación de MySQL en Windows.
     2. Instalación de MySQL en MacOS.
     3. Instalación de MySQL en Linux.
-2. [Descargando `dump.sql`.](#download-dump)
-3. [Instalación de la Base de Datos.](#install-database)
+3. [Descargando `dump.sql`.](#download-dump)
+4. [Instalación de la Base de Datos.](#install-database)
     1. [Instalación de la Base de Datos en Windows.](#install-database-windows)
     2. [Instalación de la Base de Datos en MacOS/Linux.](#install-database-macos-linux)
+
+## <a id="intro"></a>Introducción.
+
+Para instalar la Base de Datos publica, es necesario contar dos cosas: MySQL y el archivo `dump.sql`. Para instalar MySQL dirígete a la sección de [Instalación de MySQL](#install-mysql). Para descargar el archivo `dump.sql` dirígete a la sección de [Descargando `dump.sql`](#download-dump). Una vez que hayas instalado el gestor de bases de datos y descargado el archivo `dump.sql`, dirígete a [Instalación de la Base de Datos](#install-database).
 
 ## <a id="install-mysql"></a>Instalación de MySQL.
 
