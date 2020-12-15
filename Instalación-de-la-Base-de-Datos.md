@@ -21,7 +21,7 @@ El presente documente describe la serie de pasos que un usuario debe seguir a fi
 
 ## <a id="download-dump"></a>Descarga de `dump.sql`.
 
-El archivo `dump.sql` contiene dos cosas: Instrucciones y Datos. Los Datos son toda la información que el equipo de Béisbol Analítica ha recaudado para las Ligas Invernales y Mexicanas. Las instrucciones son básicamente secuencias de comandos que MySQL puede comprender a fin de organizar los datos. Para descargar el fichero `dump.sql` simplemente da click [aquí](https://github.com/andres-alvarado/beisbol-analitica/raw/main/data/dump/dump.sql).
+El archivo `dump.sql` contiene dos cosas: Instrucciones y Datos. Los Datos son toda la información que el equipo de Béisbol Analítica ha recaudado para las Ligas Invernales y Mexicanas. Las instrucciones son básicamente secuencias de comandos que MySQL puede comprender a fin de organizar los datos. Para descargar el fichero `dump.sql` simplemente da click [aquí](https://drive.google.com/file/d/1JVlT-JqOpyf2zxhSZWvOEVNKHXyF58Wk/view?usp=sharing).
 
 ## <a id="install-database"></a>Instalación de la Base de Datos.
 
