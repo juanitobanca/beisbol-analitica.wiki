@@ -20,6 +20,12 @@ MySQL es un sistema o aplicación de administración de bases de datos. La condi
 Para instalar la Bases de Datos Pública es necesario descargar e instalar la version 8 de MySQL. Sigue las instrucciones en el apartado de tu Sistema Operativo para llevar acabo la instalación:
 
 ### <a id="install-mysql-windows"></a>Instalación de MySQL 8 en Windows.
+
+Para realizar la instalación de MySQL 8 en Windows, sigue los pasos que se explican en el siguiente video realizado por Felipe Ramirez ( @AprendaPracticando en Youtube ):
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/g3UXnJUtnnA/0.jpg)](https://www.youtube.com/watch?v=g3UXnJUtnnA)
+
+
 ### <a id="install-mysql-macos"></a>Instalación de MySQL 8 en MacOS.
 ### <a id="install-mysql-linux"></a>Instalación de MySQL 8 Linux.
 
