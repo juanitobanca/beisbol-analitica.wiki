@@ -1,1 +1,1 @@
-Welcome to the beisbol-analitica wiki!
+Este wiki esta en construcción.
