@@ -35,7 +35,7 @@ Para realizar la instalación de MySQL 8 en Windows, sigue los pasos que se expl
 ## <a id="connecting-mysql"></a>Conectándose a la Base de Datos
 
 Una vez instalado MySQL Workbench, ejecútalo. Una pantalla similar a la siguiente debe mostrarse. Da click en agregar conexión y llena la siguiente información:
-* Connection Name: beisbol-analitica
+* ***Connection Name***: beisbol-analitica
 * Connection Method: Standard ( TCP/IP )
 * Hostname: 127.0.0.1
 * Port: 3306
