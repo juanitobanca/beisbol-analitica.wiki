@@ -1,9 +1,9 @@
 ## Tabla de Contenido
 1. [Introducción.](#intro)
 2. [Instalación de MySQL.](#install-mysql)
-    * [Instalación de MySQL en Windows.](#install-mysql-windows)
-    * [Instalación de MySQL en MacOS.](#install-mysql-macos)
-    * [Instalación de MySQL en Linux.](#install-mysql-linux)
+    * [Instalación de MySQL 8 en Windows.](#install-mysql-windows)
+    * [Instalación de MySQL 8 en MacOS.](#install-mysql-macos)
+    * [Instalación de MySQL 8 en Linux.](#install-mysql-linux)
 3. [Descarga de `dump.sql`.](#download-dump)
 4. [Instalación de la Base de Datos.](#install-database)
     * [Instalación de la Base de Datos en Windows.](#install-database-windows)
