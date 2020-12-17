@@ -42,3 +42,5 @@ Una vez instalado MySQL Workbench, ejecútalo. Una pantalla similar a la siguien
 * **Username:** juanito
 * **Password:** banca
 * **Default Schema:** baseball
+
+![Alt text](https://dev.mysql.com/doc/workbench/en/images/wb-home-screen-new.png)
