@@ -16,7 +16,7 @@ El presente documente describe la serie de pasos que un usuario debe seguir a fi
 
 MySQL es un sistema o aplicación de administración de bases de datos. La condición de código abierto de MySQL, que hace que su utilización sea gratuita e incluso se pueda modificar con total libertad, pudiendo descargar su código fuente. Esto ha convertido a MySQL una de las herramientas más utilizadas por los programadores orientados a Internet y Bases de Datos.
 
-Para instalar la Bases de Datos Pública es necesario descargar e instalar la version 8 de MySQL. Sigue las instrucciones en el apartado de tu Sistema Operativo para llevar acabo la instalación:
+Para instalar la Bases de Datos Pública es necesario descargar e instalar la version 8 de MySQL. Sigue las instrucciones en el apartado de tu Sistema Operativo para llevar acabo la instalación.
 
 ### <a id="install-mysql-windows"></a>Instalación de MySQL 8 en Windows.
 
