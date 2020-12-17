@@ -23,7 +23,9 @@ Para instalar la Bases de Datos Pública es necesario descargar e instalar la ve
 
 Para realizar la instalación de MySQL 8 en Windows, sigue los pasos que se explican en el siguiente video realizado por Felipe Ramirez ( @AprendaPracticando en Youtube ):
 
-<center>[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/g3UXnJUtnnA/0.jpg)](https://www.youtube.com/watch?v=g3UXnJUtnnA)</center>
+<p align="center">
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/g3UXnJUtnnA/0.jpg)](https://www.youtube.com/watch?v=g3UXnJUtnnA)</center>
+</p>
 
 
 ### <a id="install-mysql-macos"></a>Instalación de MySQL 8 en MacOS.
