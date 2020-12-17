@@ -30,6 +30,9 @@ Las tablas y procedimientos base no dependen de ninguna otra tabla dentro de la 
 
 
 ## <a id="rem"></a>Expectativa de Carrera.
+
+Las Tablas y Procedimientos relacionados a la Expectativa de Carrera calculan la Matriz de Expectativa de Carrera y el Run Value de cada jugada ofensiva. 
+
 ###  <a id="rem-dep"></a>Dependencias.
 
 Las tablas y procedimientos relacionados a la Expectativa de Carrera, Run Value dependen de las siguientes tablas:
@@ -38,5 +41,8 @@ Las tablas y procedimientos relacionados a la Expectativa de Carrera, Run Value 
 
 ###  <a id="rem-flujo"></a>Diagrama ER.
 ###  <a id="rem-tablas"></a>Tablas.
+* rem_play_by_play: Contiene el historial movimientos de bateadores y corredores a lo largo de un partido. Posee información como: outs antes y después de una jugada, posición de corredores antes y después de una jugada, carreras antes y despues de una jugada y carreras al final del inning.
+* rem_run_expectancy_matrix: Contiene la expectativa de carrera para las 24 combinaciones **out-corredores**.
+* rem_run_value: Contiene el valor ( en tėrminos de carreras ) de los diferentes eventos ofensivos.
 
 
