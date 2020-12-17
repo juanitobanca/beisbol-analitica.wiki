@@ -20,7 +20,7 @@ Las tablas y procedimientos base, como su nombre lo dice, son los cimientos de l
 
 ###  <a id="base-dep"></a>Dependencias.
 
-No dependen de ninguna otra tabla dentro de la Base de Datos.
+Las tablas y procedimientos base no dependen de ninguna otra tabla dentro de la Base de Datos.
 
 ###  <a id="base-erd"></a>Diagrama ER.
 
