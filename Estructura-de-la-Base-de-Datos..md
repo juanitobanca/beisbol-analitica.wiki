@@ -3,19 +3,31 @@
 2. [Base.](#base)
     1. [Dependencias.](#base-dep)
     2. [Diagrama ER.](#base-erd)
-    3. [Tablas.](#base-tablas)
+    3. [Procedimientos.](#base-procs)
+    4. [Tablas.](#base-tablas)
 3. [Expectativa de Carrera.](#rem)
     1. [Dependencias.](#rem-dep)
     2. [Diagrama de Flujo.](#rem-flujo)
-    3. [Tablas.](#rem-tablas)
+    3. [Procedimientos.](#base-procs)
+    4. [Tablas.](#rem-tablas)
 
 ## <a id="intro"></a>Introducción.
 Este documento describe las tablas que existen dentro de la Base de Datos. Este archivo debe ser utilizado como guía para escribir consultas.
 
 ## <a id="base"></a>Base.
+
+Las Tablas Base, como su nombre lo dice, son los cimientos de la Base de Datos. Son utilizadas a lo largo de toda la Base de Datos para realizar cálculos y crear nuevas métricas. Provienen directamente de StatsApi.
+
 ###  <a id="base-dep"></a>Dependencias.
+
+No dependen de ninguna otra tabla dentro de la Base de Datos.
+
 ###  <a id="base-erd"></a>Diagrama ER.
+
+###  <a id="base-procs"></a>Procedimientos.
+
 ###  <a id="base-tablas"></a>Tablas.
+
 
 ## <a id="rem"></a>Expectativa de Carrera.
 ###  <a id="rem-dep"></a>Dependencias.
