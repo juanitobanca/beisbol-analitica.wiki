@@ -1,0 +1,3 @@
+Pendiente. Enlistar:
+* Clientes
+* Conexion
