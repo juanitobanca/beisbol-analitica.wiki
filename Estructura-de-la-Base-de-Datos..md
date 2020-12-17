@@ -10,7 +10,7 @@
     3. [Tablas.](#rem-tablas)
 
 ## <a id="intro"></a>Introducción.
-El presente documento describe las tablas que existen dentro de la Base de Datos. Este archivo debe ser utilizado como guía para escribir consultas.
+Este documento describe las tablas que existen dentro de la Base de Datos. Este archivo debe ser utilizado como guía para escribir consultas.
 
 ## <a id="base"></a>Base.
 ###  <a id="base-dep"></a>Dependencias.
