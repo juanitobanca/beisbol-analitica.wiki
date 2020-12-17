@@ -16,7 +16,7 @@ Este documento describe las tablas que existen dentro de la Base de Datos. Este 
 
 ## <a id="base"></a>Base.
 
-Las Tablas Base, como su nombre lo dice, son los cimientos de la Base de Datos. Son utilizadas a lo largo de toda la Base de Datos para realizar cálculos y crear nuevas métricas. Provienen directamente de StatsApi.
+Las tablas Base, como su nombre lo dice, son los cimientos de la Base de Datos. Son utilizadas a lo largo de toda la Base de Datos para realizar cálculos y crear nuevas métricas. Provienen directamente de StatsApi.
 
 ###  <a id="base-dep"></a>Dependencias.
 
@@ -31,6 +31,11 @@ No dependen de ninguna otra tabla dentro de la Base de Datos.
 
 ## <a id="rem"></a>Expectativa de Carrera.
 ###  <a id="rem-dep"></a>Dependencias.
+
+Dependen de las siguientes Tablas:
+* games
+* runners
+
 ###  <a id="rem-flujo"></a>Diagrama ER.
 ###  <a id="rem-tablas"></a>Tablas.
 
