@@ -45,5 +45,5 @@ Una vez instalado MySQL Workbench, sigue los siguientes pasos:
     7. **Default Schema:** baseball
 3. Da click en **Test Connection**, una ventana de conexión exitosa debe mostrarse. Si no es el caso, has hecho algo mal.
 4. Da click en **Ok**. To conexión se ha guardado correctamente.
-5. Da doble click en la conexión recién creada. Esto te conectará a la Base de Datos. Estas listo para realizar consultas.
+5. Da doble click en la conexión recién creada. Esto te conectará a la Base de Datos. Estas list@ para realizar consultas.
 
