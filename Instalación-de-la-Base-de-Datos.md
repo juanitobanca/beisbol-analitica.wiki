@@ -49,36 +49,78 @@ Una vez que hayas instalado MySQL y descargado el fichero `dump.sql` estas listo
 
 ### <a id="install-database-windows"></a>Instalación de la Base de Datos en Windows.
 
-[ PENDIENTE ] @junger92 a realizar.
 
-### <a id="install-database-macos-linux"></a>Instalación de la Base de Datos en MacOS/Linux.
+1. Abre una [Terminal](https://www.youtube.com/watch?v=3Bo99Q-AMDo). 
 
-1. Identifica la carpeta donde hayas descargado el fichero `dump.sql`. Abre una [Terminal](https://www.youtube.com/watch?v=iVTGhoCjGTI).
-2. Inicializa el Gestor de Base de Datos MySQL con el usuario `root`:
+2. Identifica el directorio donde hayas descargado el fichero `dump.sql` y en la Terminal dirígete a dicho directorio:
 ```
-mysql -uroot -pTuPassword
+cd directorioDondeSeEncuentraDump.sql
 ```
-3. Crea un nuevo usuario en MySQL:
+
+3. Inicializa el Gestor de Base de Datos MySQL con el usuario `root`:
+```
+mysql.exe -uroot -pTuPassword
+```
+4. Crea un nuevo usuario en MySQL:
 ```
 CREATE USER 'juanito'@'localhost' IDENTIFIED BY 'banca';
 ```
-4. Cierra tu sesión de MySQL:
+5. Cierra tu sesión de MySQL:
 ```
 exit;
 ```
-5. Entra a MySQL con el nuevo usuario que acabas de crear:
+6. Entra a MySQL con el nuevo usuario que acabas de crear:
 ```
-mysql -u juanito -pbanca
+mysql.exe -u juanito -pbanca
 ```
-6. Crea la Base de Datos `baseball`:
+7. Crea la Base de Datos `baseball`:
 ```
 CREATE DATABASE baseball;
 ```
-7. Ejecuta el archivo `dump.sql`:
+8. Ejecuta el archivo `dump.sql`:
 ```
 source dump.sql;
 ```
-8. Confirma que en tu pantalla no se muestre ningún error y que puedes ejecutar consultas:
+9. Confirma que en tu pantalla no se muestre ningún error y que puedes ejecutar consultas:
+```
+SELECT majorLeague, Count(1)
+FROM games
+GROUP BY 1;
+```
+
+### <a id="install-database-macos-linux"></a>Instalación de la Base de Datos en MacOS/Linux.
+
+1. Abre una [Terminal](https://www.youtube.com/watch?v=iVTGhoCjGTI). 
+
+2. Identifica el directorio donde hayas descargado el fichero `dump.sql` y en la Terminal dirígete a dicho directorio:
+```
+cd directorioDondeSeEncuentraDump.sql
+```
+3. Inicializa el Gestor de Base de Datos MySQL con el usuario `root`:
+```
+mysql -uroot -pTuPassword
+```
+4. Crea un nuevo usuario en MySQL:
+```
+CREATE USER 'juanito'@'localhost' IDENTIFIED BY 'banca';
+```
+5. Cierra tu sesión de MySQL:
+```
+exit;
+```
+6. Entra a MySQL con el nuevo usuario que acabas de crear:
+```
+mysql -u juanito -pbanca
+```
+7. Crea la Base de Datos `baseball`:
+```
+CREATE DATABASE baseball;
+```
+8. Ejecuta el archivo `dump.sql`:
+```
+source dump.sql;
+```
+9. Confirma que en tu pantalla no se muestre ningún error y que puedes ejecutar consultas:
 ```
 SELECT majorLeague, Count(1)
 FROM games
