@@ -11,6 +11,8 @@ El presente documente describe la serie de pasos que un usuario debe seguir a fi
 
 ## <a id="install-mysql"></a>Instalación de MySQL Workbench.
 
+MySQL Workbench es una herramienta de desarrollo que permite diseñar visualmente, modelar, generar y administrar bases de datos. Incluye todo lo que necesita un desarrollador de Base de Datos para realizar consultas de información, crear modelos complejos de Entidad-Relación y también ofrece características clave para realizar tareas difíciles de gestión de cambios y documentación que normalmente requieren de mucho tiempo y esfuerzo.
+
 ### <a id="install-mysql-windows"></a>Instalación de MySQL 8 en Windows.
 ### <a id="install-mysql-macos"></a>Instalación de MySQL 8 en MacOS.
 ### <a id="install-mysql-linux"></a>Instalación de MySQL 8 en Linux.
