@@ -7,7 +7,7 @@
 3. [Conectándose a la Base de Datos.](#connecting-mysql)
 
 ## <a id="intro"></a>Introducción.
-El presente documente describe la serie de pasos que un usuario debe seguir a fin de conectarse la Base de Datos pública previamente instalada. Si aun no realizas la instalación, dirígete a [Instalación de Base de Datos](https://github.com/andres-alvarado/beisbol-analitica/wiki/Instalaci%C3%B3n-de-la-Base-de-Datos).
+Este documento describe la serie de pasos que un usuario debe seguir a fin de conectarse la Base de Datos pública previamente instalada. Si aun no realizas la instalación, dirígete a [Instalación de Base de Datos](https://github.com/andres-alvarado/beisbol-analitica/wiki/Instalaci%C3%B3n-de-la-Base-de-Datos).
 
 ## <a id="install-mysql"></a>Instalación de MySQL Workbench.
 
