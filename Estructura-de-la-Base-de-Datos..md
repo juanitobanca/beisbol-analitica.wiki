@@ -24,8 +24,7 @@ Las tablas y procedimientos base no dependen de ninguna otra tabla dentro de la 
 
 ###  <a id="base-erd"></a>Diagrama ER.
 
-![Alt text](https://i.ibb.co/CbSVCNh/ERD.png)
-
+El diagrama Entidad Relación de la Base de Datos puede ser encontrado [aquí](https://ibb.co/K28V4RF).
 
 ###  <a id="base-tablas"></a>Tablas.
 
