@@ -24,10 +24,9 @@ Las tablas y procedimientos base no dependen de ninguna otra tabla dentro de la 
 
 ###  <a id="base-erd"></a>Diagrama ER.
 
-###  <a id="base-procs"></a>Procedimientos.
-
 ###  <a id="base-tablas"></a>Tablas.
 
+###  <a id="base-procs"></a>Procedimientos.
 
 ## <a id="rem"></a>Expectativa de Carrera.
 
@@ -45,4 +44,5 @@ Las tablas y procedimientos relacionados a la Expectativa de Carrera, Run Value 
 * **rem_run_expectancy_matrix**: Contiene la expectativa de carrera para las 24 combinaciones **out-corredores**.
 * **rem_run_value**: Contiene el valor ( en términos de carreras ) de los diferentes eventos ofensivos.
 
+###  <a id="rem-procs"></a>Procedimientos.
 
