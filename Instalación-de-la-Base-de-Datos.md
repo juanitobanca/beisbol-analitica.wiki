@@ -13,10 +13,17 @@
 ## <a id="intro"></a>Introducción.
 El presente documente describe la serie de pasos que un usuario debe seguir a fin de instalar la Base de Datos pública, libre de costos y de código libre que proporciona el equipo de Béisbol Analítica. 
 
-## <a id="install-mysql"></a>Instalación de MySQL.
+## <a id="install-mysql"></a>Instalación de MySQL 8.
+
+MySQL es un sistema o aplicación de administración de bases de datos. La condición de código abierto de MySQL, que hace que su utilización sea gratuita e incluso se pueda modificar con total libertad, pudiendo descargar su código fuente. Esto ha convertido a MySQL una de las herramientas más utilizadas por los programadores orientados a Internet y Bases de Datos.
+
+Para instalar la Bases de Datos Pública es necesario descargar e instalar la version 8 de MySQL. Sigue las instrucciones en el apartado de tu Sistema Operativo para llevar acabo la instalación:
+
 ### <a id="install-mysql-windows"></a>Instalación de la Base de Datos en Windows.
 ### <a id="install-mysql-macos"></a>Instalación de la Base de Datos en MacOS.
 ### <a id="install-mysql-linux"></a>Instalación de la Base de Datos en Linux.
+
+Para instalar MySQL
 
 
 ## <a id="download-dump"></a>Descarga de `dump.sql`.
@@ -25,7 +32,7 @@ El archivo `dump.sql` contiene dos cosas: Instrucciones y Datos. Los Datos son t
 
 ## <a id="install-database"></a>Instalación de la Base de Datos.
 
-Una vez que hayas instalado MySQL y descargado el fichero `dump.sql` estas listo para instalar la Base de Datos. Sigue las instrucciones en el apartado de su Sistema Operativo para llevar acabo la instalación:
+Una vez que hayas instalado MySQL y descargado el fichero `dump.sql` estas listo para instalar la Base de Datos. Sigue las instrucciones en el apartado de tu Sistema Operativo para llevar acabo la instalación:
 * [Instalación de la Base de Datos en Windows.](#install-database-windows)
 * [Instalación de la Base de Datos en MacOS / Linux.](#install-database-macos-linux)
 
