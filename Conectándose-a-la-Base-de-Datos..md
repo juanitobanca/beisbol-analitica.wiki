@@ -15,18 +15,19 @@ MySQL Workbench es una herramienta de desarrollo que permite diseñar visualment
 
 ### <a id="install-mysql-windows"></a>Instalación de MySQL Workbench en Windows.
 
-Para realizar la instalación de MySQL 8 en Windows, sigue los pasos que se explican en el siguiente video realizado por [Felipe Ramirez](https://www.youtube.com/channel/UC_5nEYW10TwzuQk_Vg75wbw):
+Para realizar la instalación de MySQL 8 en Windows, sigue los pasos que se explican en el siguiente video realizado por [Walter Rosero](https://www.youtube.com/channel/UCaiMLX61arZ9DshxTeitRgg):
+
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Sv2vBT3dtvQ/0.jpg)](https://www.youtube.com/watch?v=Sv2vBT3dtvQ)
 
 ### <a id="install-mysql-macos"></a>Instalación de MySQL Workbench en MacOS.
 
-Para realizar la instalación de MySQL 8 en Windows, sigue los pasos que se explican en el siguiente video realizado por [Felipe Ramirez](https://www.youtube.com/channel/UC_5nEYW10TwzuQk_Vg75wbw):
+Para realizar la instalación de MySQL 8 en Windows, sigue los pasos que se explican en el siguiente video realizado por [Cristian Bladimir](https://www.youtube.com/channel/UC9KtER2Je4E_bwdGwWzGaTg):
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/lmOqnwS7N2c/0.jpg)](https://www.youtube.com/watch?v=lmOqnwS7N2c)
 
 ### <a id="install-mysql-linux"></a>Instalación de MySQL Workbench en Linux.
 
-Para realizar la instalación de MySQL 8 en Windows, sigue los pasos que se explican en el siguiente video realizado por [omarDevs](https://www.youtube.com/channel/UC_5nEYW10TwzuQk_Vg75wbw):
+Para realizar la instalación de MySQL 8 en Windows, sigue los pasos que se explican en el siguiente video realizado por [omarDevs](https://www.youtube.com/channel/UCQl-PoDvK9q4FuhxXWpLkFQ):
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/KQON0anCs3Q/0.jpg)](https://www.youtube.com/watch?v=KQON0anCs3Q)
 
