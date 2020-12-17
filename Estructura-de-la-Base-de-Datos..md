@@ -24,7 +24,7 @@ Las tablas y procedimientos base no dependen de ninguna otra tabla dentro de la 
 
 ###  <a id="base-erd"></a>Diagrama ER.
 
-![Alt text](http://ibb.co/K28V4RF)
+![Alt text](https://i.ibb.co/CbSVCNh/ERD.png)
 
 
 ###  <a id="base-tablas"></a>Tablas.
