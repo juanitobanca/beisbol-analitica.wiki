@@ -41,7 +41,7 @@ Las tablas y procedimientos relacionados a la Expectativa de Carrera, Run Value 
 ###  <a id="rem-flujo"></a>Diagrama de Flujo.
 ###  <a id="rem-tablas"></a>Tablas.
 * **rem_play_by_play**: Contiene el historial movimientos de bateadores y corredores a lo largo de un partido. Posee información como: outs antes y después de una jugada, posición de corredores antes y después de una jugada, carreras antes y después de una jugada y carreras al final del inning.
-* **rem_run_expectancy_matrix**: Contiene la expectativa de carrera para las 24 combinaciones **out-corredores**.
+* **rem_run_expectancy_matrix**: Contiene la expectativa de carrera para las 24 combinaciones *outs-corredores*.
 * **rem_run_value**: Contiene el valor ( en términos de carreras ) de los diferentes eventos ofensivos.
 
 ###  <a id="rem-procs"></a>Procedimientos.
