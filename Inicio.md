@@ -1,1 +1,0 @@
-Este es el wiki de Beisbol Analítica.
