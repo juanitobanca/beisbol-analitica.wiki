@@ -47,6 +47,24 @@ El diagrama Entidad Relación de la Base de Datos puede ser encontrado [aquí](h
 * teams    
 
 ###  <a id="base-procs"></a>Procedimientos.
+* actions                                                          
+* atbats                                                           
+* batting_orders                                                   
+* fielding_credits                                                 
+* game_batting_orders                                              
+* game_player_batting_stats                                        
+* game_player_fielding_stats                                       
+* game_player_pitching_stats                                       
+* game_player_positions                                            
+* games                                                            
+* pickoffs                                                         
+* pitches                                                          
+* players                                                          
+* rem_event_run_value                                              
+* rem_play_by_play                                                 
+* rem_run_expectancy_matrix                                        
+* runners                                                          
+* teams
 
 ## <a id="rem"></a>Expectativa de Carrera.
 
