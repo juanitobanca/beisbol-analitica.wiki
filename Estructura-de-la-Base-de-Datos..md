@@ -45,13 +45,13 @@ Las tablas y procedimientos relacionados a la Expectativa de Carrera, Run Value 
 El diagrama de flujo de la tablas de Expectativa de Carrera puede ser encontrado [aquí](https://ibb.co/9pzs1fn).
 
 ###  <a id="rem-tablas"></a>Tablas.
-* **rem_play_by_play**: Contiene el historial movimientos de bateadores y corredores a lo largo de un partido. Posee información como: outs antes y después de una jugada, posición de corredores antes y después de una jugada, carreras antes y después de una jugada y carreras al final del inning.
-* **rem_run_expectancy_matrix**: Contiene la expectativa de carrera para las 24 combinaciones *outs-corredores*.
-* **rem_run_value**: Contiene el valor ( en términos de carreras ) de los diferentes eventos ofensivos.
+<a id="rem-tbl-rpbp"> * **rem_play_by_play**: Contiene el historial movimientos de bateadores y corredores a lo largo de un partido. Posee información como: outs antes y después de una jugada, posición de corredores antes y después de una jugada, carreras antes y después de una jugada y carreras al final del inning.
+<a id="rem-tbl-rem_rem"> * **rem_run_expectancy_matrix**: Contiene la expectativa de carrera para las 24 combinaciones *outs-corredores*.
+<a id="rem-tbl-rem_rv"> * **rem_run_value**: Contiene el valor ( en términos de carreras ) de los diferentes eventos ofensivos.
 
 ###  <a id="rem-procs"></a>Procedimientos.
 
-* [rem_play_by_play](https://github.com/andres-alvarado/beisbol-analitica/blob/main/data/run_expectancy/rem_play_by_play.sql): Produce la tabla **rem_play_by_play**.
-* [rem_run_expectancy_matrix](https://github.com/andres-alvarado/beisbol-analitica/blob/main/data/run_expectancy/rem_run_expectancy_matrix.sql): Produce la **tabla rem_run_expectancy_matrix**.
-* [rem_run_value](https://github.com/andres-alvarado/beisbol-analitica/blob/main/data/run_expectancy/rem_run_value.sql): Produce la tabla **rem_run_value**.
+* [rem_play_by_play](https://github.com/andres-alvarado/beisbol-analitica/blob/main/data/run_expectancy/rem_play_by_play.sql): Produce la tabla [rem_play_by_play](#rem-tbl-rpbp).
+* [rem_run_expectancy_matrix](https://github.com/andres-alvarado/beisbol-analitica/blob/main/data/run_expectancy/rem_run_expectancy_matrix.sql): Produce la tabla [rem_run_expectancy_matrix](#rem-tbl-rem_rem).
+* [rem_run_value](https://github.com/andres-alvarado/beisbol-analitica/blob/main/data/run_expectancy/rem_run_value.sql): Produce la tabla [rem_run_value](#rem-tbl-rem_rv).
 
