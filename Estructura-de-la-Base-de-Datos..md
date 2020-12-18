@@ -51,3 +51,7 @@ El diagrama de flujo de la tablas de Expectativa de Carrera puede ser encontrado
 
 ###  <a id="rem-procs"></a>Procedimientos.
 
+* **rem_play_by_play**: Produce la tabla **rem_play_by_play**.
+* **rem_run_expectancy_matrix**: Produce la **tabla rem_run_expectancy_matrix**.
+* **rem_run_value**: Produce la tabla **rem_run_value**.
+
