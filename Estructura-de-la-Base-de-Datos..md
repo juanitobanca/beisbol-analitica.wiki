@@ -27,44 +27,44 @@ Las tablas y procedimientos base no dependen de ninguna otra tabla dentro de la 
 El diagrama Entidad Relación de la Base de Datos puede ser encontrado [aquí](https://ibb.co/K28V4RF).
 
 ###  <a id="base-tablas"></a>Tablas.
-* actions                                                          
-* atbats                                                           
-* batting_orders                                                   
-* fielding_credits                                                 
-* game_batting_orders                                              
-* game_player_batting_stats                                        
-* game_player_fielding_stats                                       
-* game_player_pitching_stats                                       
-* game_player_positions                                            
-* games                                                            
-* pickoffs                                                         
-* pitches                                                          
-* players                                                          
-* rem_event_run_value                                              
-* rem_play_by_play                                                 
-* rem_run_expectancy_matrix                                        
-* runners                                                          
-* teams    
+* **actions**                                                          
+* **atbats**                                                           
+* **batting_orders**                                                   
+* **fielding_credits**                                                 
+* **game_batting_orders**                                              
+* **game_player_batting_stats**                                        
+* **game_player_fielding_stats**                                       
+* **game_player_pitching_stats**                                       
+* **game_player_positions**                                            
+* **games**                                                            
+* **pickoffs**                                                         
+* **pitches**                                                          
+* **players**                                                          
+* **rem_event_run_value**                                              
+* **rem_play_by_play**                                                 
+* **rem_run_expectancy_matrix**                                        
+* **runners**                                                          
+* **teams**    
 
 ###  <a id="base-procs"></a>Procedimientos.
-* actions                                                          
-* atbats                                                           
-* batting_orders                                                   
-* fielding_credits                                                 
-* game_batting_orders                                              
-* game_player_batting_stats                                        
-* game_player_fielding_stats                                       
-* game_player_pitching_stats                                       
-* game_player_positions                                            
-* games                                                            
-* pickoffs                                                         
-* pitches                                                          
-* players                                                          
-* rem_event_run_value                                              
-* rem_play_by_play                                                 
-* rem_run_expectancy_matrix                                        
-* runners                                                          
-* teams
+* **actions**                                                          
+* **atbats**                                                           
+* **batting_orders**                                                   
+* **fielding_credits**                                                 
+* **game_batting_orders**                                              
+* **game_player_batting_stats**                                        
+* **game_player_fielding_stats**                                       
+* **game_player_pitching_stats**                                       
+* **game_player_positions**                                            
+* **games**                                                            
+* **pickoffs**                                                         
+* **pitches**                                                          
+* **players**                                                          
+* **rem_event_run_value**                                              
+* **rem_play_by_play**                                                 
+* **rem_run_expectancy_matrix**                                        
+* **runners**                                                          
+* **teams**
 
 ## <a id="rem"></a>Expectativa de Carrera.
 
