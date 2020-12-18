@@ -20,18 +20,18 @@ Para instalar la Bases de Datos Pública es necesario descargar e instalar la ve
 
 ### <a id="install-mysql-windows"></a>Instalación de MySQL 8 en Windows.
 
-Para realizar la instalación de MySQL 8 en Windows, sigue los pasos que se explican en el siguiente video realizado por [Felipe Ramirez](https://www.youtube.com/channel/UC_5nEYW10TwzuQk_Vg75wbw):
+Para realizar la instalación de MySQL 8 en Windows, sigue los pasos que se explican en el siguiente video realizado por [Felipe Ramirez](https://www.youtube.com/watch?v=g3UXnJUtnnA):
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/g3UXnJUtnnA/0.jpg)](https://www.youtube.com/watch?v=g3UXnJUtnnA)
 
 ### <a id="install-mysql-macos"></a>Instalación de MySQL 8 en MacOS.
 
-Para realizar la instalación de MySQL 8 en MacOS, sigue los pasos que se explican en el siguiente video realizado por [Andrės Cruz](https://www.youtube.com/channel/UCx2k2IT5x9j5MRXhMrlL96A):
+Para realizar la instalación de MySQL 8 en MacOS, sigue los pasos que se explican en el siguiente video realizado por [Andrės Cruz](https://www.youtube.com/watch?v=MapTLPBiP-M):
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/MapTLPBiP-M/0.jpg)](https://www.youtube.com/watch?v=MapTLPBiP-M)
 
 ### <a id="install-mysql-linux"></a>Instalación de MySQL 8 Linux.
-Para realizar la instalación de MySQL 8 en MacOS, sigue los pasos que se explican en el siguiente video realizado por [Walter Rosero](https://www.youtube.com/channel/UCaiMLX61arZ9DshxTeitRgg):
+Para realizar la instalación de MySQL 8 en MacOS, sigue los pasos que se explican en el siguiente video realizado por [Walter Rosero](https://www.youtube.com/watch?v=pKtEcgtwf_o):
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/pKtEcgtwf_o/0.jpg)](https://www.youtube.com/watch?v=pKtEcgtwf_o)
 
