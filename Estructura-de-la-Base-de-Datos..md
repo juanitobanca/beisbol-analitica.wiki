@@ -43,20 +43,20 @@ El diagrama Entidad Relación de la Base de Datos puede ser encontrado [aquí](h
 * **teams**: Todos los equipo que han participado en algún partido contenido en la Base de Datos. Incluye fecha y lugar de nacimiento, nombre, entre otros.   
 
 ###  <a id="base-procs"></a>Procedimientos.
-* **actions**                                                          
-* **atbats**                                                           
-* **batting_orders**                                                   
-* **fielding_credits**                                                 
-* **game_player_batting_stats**                                        
-* **game_player_fielding_stats**                                       
-* **game_player_pitching_stats**                                       
-* **game_player_positions**                                            
-* **games**                                                            
-* **pickoffs**                                                         
-* **pitches**                                                          
-* **players**                                                                                               
-* **runners**                                                          
-* **teams**
+* **actions**: Produce la tabla actions.                                                          
+* **atbats**: Produce la tabla atbats.                                                             
+* **batting_orders**: Produce la tabla batting_orders.                                                     
+* **fielding_credits**: Produce la tabla fielding_credits.                                                   
+* **game_player_batting_stats**: Produce la tabla game_player_batting_stats.                                          
+* **game_player_fielding_stats**: Produce la tabla game_player_fielding_stats.                                         
+* **game_player_pitching_stats**: Produce la tabla game_player_pitching_stats.                                         
+* **game_player_positions**: Produce la tabla game_player_positions.                                              
+* **games**: Produce la tabla games.                                                              
+* **pickoffs**: Produce la tabla pickoffs.                                                           
+* **pitches**: Produce la tabla pitches.                                                            
+* **players**: Produce la tabla players.                                                                                                 
+* **runners** : Produce la tabla runners.                                                           
+* **teams**: Produce la tabla teams.  
 
 ## <a id="rem"></a>Expectativa de Carrera.
 
