@@ -34,23 +34,19 @@ El diagrama Entidad Relación de la Base de Datos puede ser encontrado [aquí](h
 * **game_player_batting_stats**: Métricas ofensivas de cada bateador/corredor que actuó en un partido.                                     
 * **game_player_fielding_stats**: Métricas de fildeo de cada jugador que actuó a la defensiva en un partido.                                       
 * **game_player_pitching_stats**: Métricas de pitcheo de cada lanzador que actuó en un partido.                                              
-* **game_player_positions**                                            
-* **games**                                                            
-* **pickoffs**                                                         
-* **pitches**                                                          
-* **players**                                                          
-* **rem_event_run_value**                                              
-* **rem_play_by_play**                                                 
-* **rem_run_expectancy_matrix**                                        
-* **runners**                                                          
-* **teams**    
+* **game_player_positions**: Posiciones defensivas que tomaron los jugadores a lo largo de un partido.                                            
+* **games**: Historial de los partidos recabados por el equipo de Béisbol Analítica. Incluye el resultado del partido, equipos participantes, innings programados, fecha, estadio, entre otros.                                                            
+* **pickoffs**: Historial de los pickoffs que se llevaron a cabo en un partido.                                                         
+* **pitches**: Historial de todos los picheos que se lanzaron a lo largo de un partido. Incluye cuentas de bateo, coordenadas donde cayó la pelota en el campo, coordenadas donde cruzó el lanzamiento el plato, acción del bateador( swing, no swing ), entre otros.                                                        
+* **players**: Todos los jugadores que han participado en algún partido contenido en la Base de Datos. Incluye fecha y lugar de nacimiento, nombre, entre otros.                                                                                             
+* **runners**: Historial de movimiento de los corredores a lo largo de un partido.                                                          
+* **teams**: Todos los equipo que han participado en algún partido contenido en la Base de Datos. Incluye fecha y lugar de nacimiento, nombre, entre otros.   
 
 ###  <a id="base-procs"></a>Procedimientos.
 * **actions**                                                          
 * **atbats**                                                           
 * **batting_orders**                                                   
 * **fielding_credits**                                                 
-* **game_batting_orders**                                              
 * **game_player_batting_stats**                                        
 * **game_player_fielding_stats**                                       
 * **game_player_pitching_stats**                                       
@@ -58,10 +54,7 @@ El diagrama Entidad Relación de la Base de Datos puede ser encontrado [aquí](h
 * **games**                                                            
 * **pickoffs**                                                         
 * **pitches**                                                          
-* **players**                                                          
-* **rem_event_run_value**                                              
-* **rem_play_by_play**                                                 
-* **rem_run_expectancy_matrix**                                        
+* **players**                                                                                               
 * **runners**                                                          
 * **teams**
 
