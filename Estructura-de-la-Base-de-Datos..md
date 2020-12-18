@@ -42,7 +42,7 @@ Las tablas y procedimientos relacionados a la Expectativa de Carrera, Run Value 
 
 ###  <a id="rem-flujo"></a>Diagrama de Flujo.
 
-El diagrama de flujo de la tablas de Expectativa de Carrera puede ser encontrado [aquí](https://i.ibb.co/xjqhpvD/rem.png).
+El diagrama de flujo de la tablas de Expectativa de Carrera puede ser encontrado [aquí](https://ibb.co/9pzs1fn).
 
 ###  <a id="rem-tablas"></a>Tablas.
 * **rem_play_by_play**: Contiene el historial movimientos de bateadores y corredores a lo largo de un partido. Posee información como: outs antes y después de una jugada, posición de corredores antes y después de una jugada, carreras antes y después de una jugada y carreras al final del inning.
