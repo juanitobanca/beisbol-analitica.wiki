@@ -20,11 +20,24 @@ Estas son los identificadores de las ligas LatinoAmericanas para las cuales pued
 
 Para obtener los standings, se debe hacer un llamado al endpoint `standings`.
 * Argumentos Requeridos:
+    * leagueId
+* Argumentos Opcionales:
     * season
     * standingsTypes
     * date
     * hydrate
     * fields
-* Argumentos Opcionales:
 
+Ejemplos de llamados utilizando php:
+```
+#! /usr/local/bin/php
 
+<?php
+
+$response = file_get_contents("http://statsapi.mlb.com/api/v1/standings?leagueId=131");
+$data = json_decode($response);
+
+var_dump($data->records);
+
+?>
+```
