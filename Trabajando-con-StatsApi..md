@@ -41,3 +41,36 @@ var_dump($data->records);
 
 ?>
 ```
+
+
+## <a id="standings"></a>Líderes
+
+Para obtener a los líderes en algunas mêtricas se debe hacer un llamado al endpoint `stats_leaders`.
+* Argumentos Requeridos:
+    * leaderCategories
+* Argumentos Opcionales:
+    *leaderCategories
+    *playerPool
+    *leaderGameTypes
+    *statGroup
+    *season
+    *leagueId
+    *sportId
+    *hydrate
+    *limit
+    *fields
+    *statType
+
+Ejemplos de llamados utilizando php:
+```
+#! /usr/local/bin/php
+
+<?php
+
+$response = file_get_contents("http://statsapi.mlb.com/api/v1/standings?leagueId=131");
+$data = json_decode($response);
+
+var_dump($data->records);
+
+?>
+```
