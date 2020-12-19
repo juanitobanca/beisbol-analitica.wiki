@@ -76,11 +76,15 @@ mysql.exe -u juanito -pbanca
 ```
 CREATE DATABASE baseball;
 ```
-8. Ejecuta el archivo `dump.sql`:
+8. Utiliza la Base de Datos `baseball`:
+```
+USE baseball;
+```
+9. Ejecuta el archivo `dump.sql`:
 ```
 source dump.sql;
 ```
-9. Confirma que en tu pantalla no se muestre ningún error y que puedes ejecutar consultas:
+10. Confirma que en tu pantalla no se muestre ningún error y que puedes ejecutar consultas:
 ```
 SELECT majorLeague, Count(1)
 FROM games
@@ -115,11 +119,15 @@ mysql -u juanito -pbanca
 ```
 CREATE DATABASE baseball;
 ```
-8. Ejecuta el archivo `dump.sql`:
+8. Utiliza la Base de Datos `baseball`:
+```
+USE baseball;
+```
+9. Ejecuta el archivo `dump.sql`:
 ```
 source dump.sql;
 ```
-9. Confirma que en tu pantalla no se muestre ningún error y que puedes ejecutar consultas:
+10. Confirma que en tu pantalla no se muestre ningún error y que puedes ejecutar consultas:
 ```
 SELECT majorLeague, Count(1)
 FROM games
