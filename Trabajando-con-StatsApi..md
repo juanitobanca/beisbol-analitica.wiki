@@ -49,17 +49,17 @@ Para obtener a los líderes en algunas mêtricas se debe hacer un llamado al end
 * Argumentos Requeridos:
     * leaderCategories
 * Argumentos Opcionales:
-    *leaderCategories
-    *playerPool
-    *leaderGameTypes
-    *statGroup
-    *season
-    *leagueId
-    *sportId
-    *hydrate
-    *limit
-    *fields
-    *statType
+    * leaderCategories
+    * playerPool
+    * leaderGameTypes
+    * statGroup
+    * season
+    * leagueId
+    * sportId
+    * hydrate
+    * limit
+    * fields
+    * statType
 
 Ejemplos de llamados utilizando php:
 ```
