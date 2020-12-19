@@ -65,8 +65,8 @@ Ejemplos de llamados utilizando PHP:
 ```
 #! /usr/local/bin/php
 
+Bateo:
 <?php
-# Bateo
 $response = file_get_contents("https://statsapi.mlb.com/api/v1/stats/leaders?leagueId=132&leaderCategories=battingAverage,sluggingPercentage,onBasePercentage&leaderGameTypes=R&statGroup=hitting&season=2020&hydrate=person&limit=5");
 $data = json_decode($response);
 
@@ -75,11 +75,11 @@ var_dump($data->records);
 ?>
 ```
 
+Pitcheo:
 ```
 #! /usr/local/bin/php
 
 <?php
--- Pitcheo
 $response = file_get_contents("https://statsapi.mlb.com/api/v1/stats/leaders?leagueId=132&leaderCategories=wins,losses&leaderGameTypes=R&statGroup=pitching&season=2020&hydrate=person&limit=5");
 $data = json_decode($response);
 
