@@ -67,7 +67,7 @@ Ejemplos de llamados utilizando php:
 
 <?php
 
-$response = file_get_contents("http://statsapi.mlb.com/api/v1/standings?leagueId=131");
+$response = file_get_contents("https://statsapi.mlb.com/api/v1/stats/leaders?leagueId=132&leaderCategories=battingAverage&leaderGameTypes=R&statGroup=hitting&season=2020&hydrate=person&limit=5");
 $data = json_decode($response);
 
 var_dump($data->records);
