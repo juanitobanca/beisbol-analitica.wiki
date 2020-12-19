@@ -63,7 +63,7 @@ Para obtener a los líderes en algunas mêtricas se debe hacer un llamado al end
     * fields
     * statType
 
-Ejemplos de llamados utilizando PHP:
+Ejemplos de llamados utilizando PHP.
 Bateo:
 ```
 #! /usr/local/bin/php
