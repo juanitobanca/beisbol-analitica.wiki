@@ -62,10 +62,10 @@ Para obtener a los líderes en algunas mêtricas se debe hacer un llamado al end
     * statType
 
 Ejemplos de llamados utilizando PHP:
+Bateo:
 ```
 #! /usr/local/bin/php
 
-Bateo:
 <?php
 $response = file_get_contents("https://statsapi.mlb.com/api/v1/stats/leaders?leagueId=132&leaderCategories=battingAverage,sluggingPercentage,onBasePercentage&leaderGameTypes=R&statGroup=hitting&season=2020&hydrate=person&limit=5");
 $data = json_decode($response);
