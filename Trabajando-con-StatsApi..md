@@ -2,6 +2,8 @@
 1. [Introducción.](#intro)
 2. [Ligas](#ligas)
 3. [Standings](#standings)
+4. [Líderes](#líderes)
+
 
 ## <a id="intro"></a>Introducción.
 Este documento describe la serie de pasos que un usuario debe seguir a fin de poder ejecutar llamadas a StatsApi
@@ -43,7 +45,7 @@ var_dump($data->records);
 ```
 
 
-## <a id="standings"></a>Líderes
+## <a id="lideres"></a>Líderes.
 
 Para obtener a los líderes en algunas mêtricas se debe hacer un llamado al endpoint `stats_leaders`.
 * Argumentos Requeridos:
