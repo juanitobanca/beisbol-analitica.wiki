@@ -6,7 +6,7 @@
 
 
 ## <a id="intro"></a>Introducción.
-Este documento describe la serie de pasos que un usuario debe seguir a fin de poder ejecutar llamadas a StatsApi
+Este documento describe la serie de pasos que un usuario debe seguir a fin de poder ejecutar llamadas a StatsApi.
 
 ## <a id="ligas"></a>Ligas.
 
