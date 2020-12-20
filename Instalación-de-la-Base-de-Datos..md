@@ -1,42 +1,41 @@
 ## Tabla de Contenido
 1. [Introducción.](#intro)
-2. [Instalación de MySQL.](#install-mysql)
-    * [Instalación de MySQL 8 en Windows.](#install-mysql-windows)
-    * [Instalación de MySQL 8 en MacOS.](#install-mysql-macos)
-    * [Instalación de MySQL 8 en Linux.](#install-mysql-linux)
-3. [Descarga de `dump.sql`.](#download-dump)
+2. [Instalación de MySQL](#install-mysql)
+    * [Instalación de MySQL 8.0 en Windows](#install-mysql-windows)
+    * [Instalación de MySQL 8.0 en MacOS](#install-mysql-macos)
+    * [Instalación de MySQL 8.0 en Linux](#install-mysql-linux)
+3. [Descarga de `dump.sql`](#download-dump)
 4. [Instalación de la Base de Datos.](#install-database)
     * [Instalación de la Base de Datos en Windows.](#install-database-windows)
     * [Instalación de la Base de Datos en MacOS/Linux.](#install-database-macos-linux)
 
-## <a id="intro"></a>Introducción.
+## <a id="intro"></a>Introducción
 El presente documento describe los pasos que se deben seguir para instalar la Base de Datos que proporciona el equipo de Béisbol Analítica; esta base de datos es pública, libre de costos y de código libre.
 
-## <a id="install-mysql"></a>Instalación de MySQL 8.0
+## <a id="install-mysql"></a>Instalación de MySQL
 
-MySQL es un sistema de administración de bases de datos relacional (RDMBS - Relational Database Management System), es decir, gestiona una colección de elementos de datos organizados en una conjunto de tablas formadas por filas (registros) y columnas (campos). MySQL está desarrollado bajo una licencia dual, donde una de ellas es de carácter comercial, gestionada por la compañía Oracle. La otra licencia es de código abierto, permitiendo que su utilización sea gratuita e incluso se pueda modificar con total libertad, a partir de su código fuente, lo que a hecho que MySQL sea una de las herramientas más utilizadas por los programadores orientados a Internet y Bases de Datos.
+**MySQL** es un sistema de administración o motor de bases de datos relacional (*RDMBS* - Relational Database Management System), es decir, gestiona una colección de elementos de datos organizados en una conjunto de tablas formadas por filas (registros) y columnas (campos). Está desarrollado bajo una licencia dual, donde una de ellas es de carácter comercial, gestionada por la compañía Oracle; la otra licencia es de código abierto, permitiendo que su utilización sea gratuita e incluso se pueda modificar con total libertad, a partir de su código fuente, lo que a hecho que MySQL sea una de las herramientas más utilizadas por los programadores orientados a Internet y Bases de Datos.
 
 MySQL puede ser instalado y gestionado en diferentes plataformas, incluyendo Windows, macOS y varios sabores de Unix/Linux, tanto de manera local (en la máquina host) o en un servidor remoto (físico o virtualizado).
 
-La Base de Datos de Béisbol Analítica es gestionada con MySQL, versión 8.0 (la versión más reciente al momento de escribir este documento). 
+La Base de Datos de Béisbol Analítica es gestionada con **MySQL, versión 8.0** (la versión más reciente al momento de escribir este documento). 
 
 A continuación se listan los recursos donde se describe la instalación de esta base de datos, en tres de los sistemas operativos más usados: Windows, macOS y Linux. Sigue las instrucciones en el apartado de tu Sistema Operativo para llevar acabo la instalación.
 
-### <a id="install-mysql-windows"></a>Instalación de MySQL 8.0 en Windows.
+### <a id="install-mysql-windows"></a>Instalación de MySQL 8.0 en Windows
 
-Para realizar la instalación de MySQL 8 en Windows, sigue los pasos que se explican en el siguiente video realizado por [Felipe Ramirez](https://www.youtube.com/watch?v=g3UXnJUtnnA):
+Para realizar la instalación de [MySQL 8.0 en Windows](https://dev.mysql.com/doc/refman/8.0/en/windows-installation.html), sigue los pasos que se explican en el siguiente video realizado por [Felipe Ramirez](https://www.youtube.com/watch?v=g3UXnJUtnnA):
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/g3UXnJUtnnA/0.jpg)](https://www.youtube.com/watch?v=g3UXnJUtnnA)
 
 ### <a id="install-mysql-macos"></a>Instalación de MySQL 8.0 en MacOS.
-
-Para realizar la instalación de MySQL 8.0 en MacOS, sigue los pasos que se explican en el siguiente video realizado por [Andrės Cruz](https://www.youtube.com/watch?v=MapTLPBiP-M):
+Para realizar la instalación de [MySQL 8.0 en MacOS](https://dev.mysql.com/doc/mysql-osx-excerpt/8.0/en/osx-installation.html), sigue los pasos que se explican en el siguiente video realizado por [Andrės Cruz](https://www.youtube.com/watch?v=MapTLPBiP-M): 
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/MapTLPBiP-M/0.jpg)](https://www.youtube.com/watch?v=MapTLPBiP-M)
-Documentación oficial: https://dev.mysql.com/doc/mysql-osx-excerpt/8.0/en/osx-installation.html
 
 ### <a id="install-mysql-linux"></a>Instalación de MySQL 8 Linux.
-Para realizar la instalación de MySQL 8.0 en Ubuntu Linux, sigue los pasos que se explican en el siguiente video realizado por [Walter Rosero](https://www.youtube.com/watch?v=pKtEcgtwf_o):
+
+Para realizar la instalación de [MySQL 8.0 en Linux](https://dev.mysql.com/doc/refman/8.0/en/linux-installation.html), se debe tener en cuenta la distribución y el administrador de paquetes de la misma. El video realizado por [Walter Rosero](https://www.youtube.com/watch?v=pKtEcgtwf_o) explica los pasos para la instalación de MySQL 5.7 en Ubuntu 
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/pKtEcgtwf_o/0.jpg)](https://www.youtube.com/watch?v=pKtEcgtwf_o)
 
