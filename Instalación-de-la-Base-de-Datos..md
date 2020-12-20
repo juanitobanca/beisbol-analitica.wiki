@@ -23,7 +23,6 @@ La Base de Datos de Béisbol Analítica es gestionada con **MySQL, versión 8.0*
 A continuación se listan los recursos donde se describe la instalación de esta base de datos, en tres de los sistemas operativos más usados: Windows, macOS y Linux. Sigue las instrucciones en el apartado de tu Sistema Operativo para llevar acabo la instalación.
 
 ### <a id="install-mysql-windows"></a>Instalación de MySQL 8.0 en Windows
-
 Para realizar la instalación de [MySQL 8.0 en Windows](https://dev.mysql.com/doc/refman/8.0/en/windows-installation.html), sigue los pasos que se explican en el siguiente video realizado por [Felipe Ramirez](https://www.youtube.com/watch?v=g3UXnJUtnnA):
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/g3UXnJUtnnA/0.jpg)](https://www.youtube.com/watch?v=g3UXnJUtnnA)
