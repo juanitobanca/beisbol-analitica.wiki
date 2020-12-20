@@ -5,9 +5,12 @@
     * [Instalación de MySQL 8.0 en MacOS](#install-mysql-macos)
     * [Instalación de MySQL 8.0 en Linux](#install-mysql-linux)
 3. [Descarga de `dump.sql`](#download-dump)
-4. [Instalación de la Base de Datos.](#install-database)
-    * [Instalación de la Base de Datos en Windows.](#install-database-windows)
-    * [Instalación de la Base de Datos en MacOS/Linux.](#install-database-macos-linux)
+4. [Instalación de la Base de Datos](#install-database)
+    * [Instalación de la Base de Datos en Windows](#install-database-windows)
+    * [Instalación de la Base de Datos en MacOS/Linux](#install-database-macos-linux)
+5. [Conexión a la Base de Datos](#database-connection)
+    * [MySQL Workbench](##database-connection-workbench)
+    * [sqlDeveloper](##database-connection-sqlDeveloper)
 
 ## <a id="intro"></a>Introducción
 El presente documento describe los pasos que se deben seguir para instalar la Base de Datos que proporciona el equipo de Béisbol Analítica; esta base de datos es pública, libre de costos y de código libre.
@@ -137,5 +140,11 @@ FROM games
 GROUP BY 1;
 ```
 
+## <a id="#database-connection"></a>Conexión a la Base de Datos
+TODO
 
+### <a id="database-connection-workbench"></a>MySQL Workbench
+TODO
 
+### <a id="database-connection-sqlDeveloper"></a>sqlDeveloper
+TODO
