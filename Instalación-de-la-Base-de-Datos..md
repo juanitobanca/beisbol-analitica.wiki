@@ -36,13 +36,52 @@ Para realizar la instalación de [MySQL 8.0 en MacOS](https://dev.mysql.com/doc/
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/MapTLPBiP-M/0.jpg "Instalar y configurar MySQL en MacOS")](https://www.youtube.com/watch?v=MapTLPBiP-M)
 
 ### <a id="install-mysql-linux"></a>Instalación de MySQL Linux.
-Para realizar la instalación de [MySQL 8.0 en Linux](https://dev.mysql.com/doc/refman/8.0/en/linux-installation.html), se debe tener en cuenta la distribución y el administrador de paquetes de la misma. Las distribuciones actuales cuentan en su repositorio con la versión 5.7, por lo que se recomienda agregar el repositorio de MySQL que ya tiene la versión 8.0 a la lista de fuentes del sistema. Para una distribución basada en Debian (como Ubuntu), los pasos se pueden consultar [aquí](https://ubunlog.com/mysql-8-base-datos-ubuntu/).
+Para realizar la instalación de [MySQL 8.0 en Linux](https://dev.mysql.com/doc/refman/8.0/en/linux-installation.html), se debe tener en cuenta la distribución y el administrador de paquetes de la misma. Las distribuciones actuales cuentan en su repositorio con la versión 5.7, por lo que se recomienda agregar el repositorio de MySQL que ya tiene la versión 8.0 a la lista de fuentes del sistema antes de instalar. Para una distribución basada en Debian (como Ubuntu), los pasos se pueden consultar [aquí](https://ubunlog.com/mysql-8-base-datos-ubuntu/).
 
-En el video realizado por [Walter Rosero](https://www.youtube.com/watch?v=pKtEcgtwf_o) se explican los pasos para la instalación de MySQL 5.7 en Ubuntu, que es la versión por defecto que tiene el repositorio. Este video puede servir como guía durante el proceso de instalación una vez que se haya actualizado el repositorio.
+En el video realizado por [Walter Rosero](https://www.youtube.com/watch?v=pKtEcgtwf_o) se explican los pasos para la instalación de MySQL 5.7 en Ubuntu, que es la versión por defecto que tiene el repositorio de esa distribución. Este video puede servir como guía durante el proceso de instalación una vez que se haya actualizado el repositorio.
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/pKtEcgtwf_o/0.jpg "MySQL Server y MySQL Workbench en Ubutnu")](https://www.youtube.com/watch?v=pKtEcgtwf_o)
 
-En caso que ya tenga instalada una versión anterior a 8.0 es necesario hacer un [upgrade](https://dev.mysql.com/doc/refman/8.0/en/upgrading.html).
+
+En caso que ya se tenga instalada una versión anterior a 8.0 es necesario hacer un [upgrade](https://dev.mysql.com/doc/refman/8.0/en/upgrading.html). Se recomienda hacer el upgrade versión a versión, es decir, si se tiene instalada la versión 5.6 primero hacer el upgrade a 5.7 antes de pasar a la 8.0. 
+
+### <a id="upgrade-mysql"></a>Upgrade a MySQL 8.0 en RHEL.
+Los pasos para hacer el upgrade, desde **5.7 a 8.0 en RHEL7** (Red Hat Enterprise Linux Server release 7
+9 (Maipo)), son:
+1. Revisar la versión instalada:
+ ```
+ $ mysql --version
+ mysql Ver 14.14 Distrib 5.7.32, for Linux (x86_64) using EditLine wrapper
+```
+2. Revisar los sub-repositorios disponibles para MySQL.
+ ```
+ $ yum repolist all | grep mysql
+```
+3. Desabilitar el sub-repositorio actual y habilitar el deseado para el upgrade
+ ```
+ $ sudo yum-config-manager --disable mysql57-community
+ $ sudo yum-config-manager --enable mysql80-community
+```
+La información de los sub-repositorios se puede verificar en el archivo /etc/yum.repos.d/mysql-community.repo
+4. Verificar que el repositorio deseado ha sido correctamente habilitado.
+ ```
+ $ yum repolist enabled | grep mysql
+```
+5. **Únicamente** para RHEL8 y Oracle Linux 8 es necesario deshabilitar el módulo de MySQL
+```
+ $ sudo yum module disable mysql
+```
+6. Upgrade MySQL
+```
+ $ sudo yum update mysql-server
+```
+MySQL se reinicia automáticamente después del update con YUM.
+
+7. Verificar la versión instalada
+```
+ $ mysql --version
+ mysql Ver 8.0.22 for Linux on x86_64 (MySQL Community Server - GPL)
+```
 
 ## <a id="download-dump"></a>Descarga de `dump.sql`.
 
