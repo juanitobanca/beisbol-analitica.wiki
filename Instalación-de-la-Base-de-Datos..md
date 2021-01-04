@@ -9,8 +9,8 @@
     * [Instalación de la Base de Datos en Windows](#install-database-windows)
     * [Instalación de la Base de Datos en MacOS/Linux](#install-database-macos-linux)
 5. [Conexión a la Base de Datos](#database-connection)
-    * [MySQL Workbench](##database-connection-workbench)
-    * [SQL Developer](##database-connection-sqlDeveloper)
+    * [MySQL Workbench](#database-connection-workbench)
+    * [SQL Developer](#database-connection-sqlDeveloper)
 
 ## <a id="intro"></a>Introducción
 El presente documento describe los pasos que se deben seguir para instalar la Base de Datos que proporciona el equipo de Béisbol Analítica; esta base de datos es pública, libre de costos y de código libre.
