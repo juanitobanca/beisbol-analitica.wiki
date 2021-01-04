@@ -10,7 +10,7 @@
     * [Instalación de la Base de Datos en MacOS/Linux](#install-database-macos-linux)
 5. [Conexión a la Base de Datos](#database-connection)
     * [MySQL Workbench](##database-connection-workbench)
-    * [SQLDeveloper](##database-connection-sqlDeveloper)
+    * [SQL Developer](##database-connection-sqlDeveloper)
 
 ## <a id="intro"></a>Introducción
 El presente documento describe los pasos que se deben seguir para instalar la Base de Datos que proporciona el equipo de Béisbol Analítica; esta base de datos es pública, libre de costos y de código libre.
@@ -186,5 +186,5 @@ Existen varias interfaces visuales para conectarse con el motor de Base de Datos
 ### <a id="database-connection-workbench"></a>MySQL Workbench
 [**MySQL Workbench**](https://www.mysql.com/products/workbench/) es una herramienta visual de diseño de bases de datos gratuita que integra desarrollo en SQL, administración, diseño, creación y mantenimiento en un ambiente de desarrollo integrado (IDE). Por defecto, es la herramienta usada con el motor de MySQL, actualmente se encuentra en la versión 8 y cuenta con soporte multi-plataforma.
 
-### <a id="database-connection-sqlDeveloper"></a>SQLDeveloper
-[**SQLDeveloper**](https://www.oracle.com/mx/tools/technologies/whatis-sql-developer.html) es otra interfaz gráfica de usuario gratuita multi-plataforma que ofrece herramientas similares a MySQL Workbench. Principalmente se utiliza para conectarse a la base de datos de Oracle, pero mediante un controlador JDBC es posible conectarse con otras bases de datos. Los pasos para utilizar sqlDeveloper con MySQL se puede seguir [aquí](https://logic.edchen.org/how-sql-developer-connect-mysql/).
+### <a id="database-connection-sqlDeveloper"></a>SQL Developer
+[**SQL Developer**](https://www.oracle.com/mx/tools/technologies/whatis-sql-developer.html) es otra interfaz gráfica de usuario gratuita multi-plataforma que ofrece herramientas similares a MySQL Workbench. Principalmente se utiliza para conectarse a la base de datos de Oracle, pero mediante un controlador JDBC es posible conectarse con otras bases de datos. Los pasos para utilizar sqlDeveloper con MySQL se puede seguir [aquí](https://logic.edchen.org/how-sql-developer-connect-mysql/).
