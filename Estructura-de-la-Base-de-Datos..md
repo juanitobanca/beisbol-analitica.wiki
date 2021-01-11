@@ -27,6 +27,7 @@ Las tablas y procedimientos base no dependen de ninguna otra tabla dentro de la 
 El diagrama Entidad Relación de la Base de Datos puede ser encontrado [aquí](https://ibb.co/K28V4RF).
 
 ###  <a id="base-tablas"></a>Tablas.
+Las tablas utilizadas en la base de datos se listan a continuación. Para una descripción más detallada ir a [aquí](https://github.com/andres-alvarado/beisbol-analitica/wiki/Tablas-de-la-Base-de-Datos).
 * **actions**: Contiene el historial de acciones realizadas durante un partido. Incluye sustituciones ofensivas y defensivas, revisión de jugadas, visita del manager a la loma, entre otros.                                                          
 * **atbats**: Contiene el historial de apariciones al plato de un partido. Incluye el resultado del atbat, cuenta de outs, strikes y bolas, descripción de jugada, entre otros.                                                     
 * **batting_orders**: Contiene el orden al bat de los equipos que se enfrentan en un partido.                                                   
