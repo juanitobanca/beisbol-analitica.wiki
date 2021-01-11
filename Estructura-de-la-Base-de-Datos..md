@@ -12,11 +12,11 @@
     4. [Tablas.](#rem-tablas)
 
 ## <a id="intro"></a>Introducción.
-Este documento describe las tablas que existen dentro de la Base de Datos. Este archivo debe ser utilizado como guía para escribir consultas.
+Este documento describe las tablas disponibles en la Base de Datos de Beisbol Analítica así como los procedimientos y vistas que sobre ellas se generen. Su finalidad es ser utilizado como guía para escribir consultas.
 
 ## <a id="base"></a>Base.
 
-Las tablas y procedimientos base, como su nombre lo dice, son los cimientos de la Base de Datos. Son utilizadas a lo largo de toda la Base de Datos para realizar cálculos y crear nuevas métricas. Provienen directamente de StatsApi.
+Las tablas y procedimientos base provienen directamente de StatsApi, son los cimientos de la Base de Datos de Beisbol Analítica. Son utilizadas para realizar cálculos y crear nuevas métricas.
 
 ###  <a id="base-dep"></a>Dependencias.
 
