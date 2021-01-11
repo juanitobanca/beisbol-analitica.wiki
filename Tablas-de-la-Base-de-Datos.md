@@ -1,5 +1,5 @@
 ## Introducción
-La siguiente guía contiene información sobre las tablas dentro de la Base de Datos, con sus columnas, llaves primarias e índices. Contiene también información de las vistas que se creen sobre las tablas base, sus columnas y las consultas o queries que las generan. Como referencia:
+La siguiente guía contiene información sobre las tablas dentro de la Base de Datos, con sus columnas, llaves primarias e índices. Contiene también información de las vistas que se generen sobre las tablas base, sus columnas y las consultas o queries que las generan. Como referencia:
 * **Tablas**: son la unidad básica de almacenamiento, los datos se almacenan en filas y columnas.
 * **Vistas**: son representaciones lógicas de una tabla o combinación de tablas. Una vista es una consulta almacenada que toma sus datos de las tablas en las cuales se basa.
 
@@ -11,6 +11,10 @@ Esta tabla contiene el *historial de acciones realizadas durante un partido*. In
 #### Detalles
 * Schema: Baseball
 * Tipo de Objeto: Tabla
+
+#### Llave Primaria
+| Nombre         | Dato    | Longitud | Not-null  | Comentarios            |
+| -------------- | :------ | -------- | --------- | ---------------------- |
 
 #### Columnas
 | Nombre         | Dato    | Longitud | Not-null  | Comentarios            |
