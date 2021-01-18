@@ -15,7 +15,7 @@ MySQL Workbench es una herramienta de desarrollo que permite diseñar visualment
 
 ### <a id="install-mysql-windows"></a>Instalación de MySQL Workbench en Windows.
 
-Para realizar la instalación de MySQL 8 en Windows, sigue los pasos que se explican en el siguiente video realizado por [Walter Rosero](https://www.youtube.com/watch?v=Sv2vBT3dtvQ). Considera que a aunque en el video se realiza la instalación de varias herramientas de MySQL( minuto 4:47), en este momento únicamente necesitas instalar MySQL Workbench:
+Para realizar la instalación de MySQL 8 en Windows, sigue los pasos que se explican en el siguiente video realizado por [Walter Rosero](https://www.youtube.com/watch?v=Sv2vBT3dtvQ). Considera que a aunque en el video se realiza la instalación de varias herramientas de MySQL(minuto 4:47), en este momento únicamente necesitas instalar MySQL Workbench:
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Sv2vBT3dtvQ/0.jpg)](https://www.youtube.com/watch?v=Sv2vBT3dtvQ)
 
