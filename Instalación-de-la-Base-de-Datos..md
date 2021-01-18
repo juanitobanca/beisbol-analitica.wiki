@@ -110,23 +110,27 @@ mysql.exe -uroot -pTuPassword
 ```
 CREATE USER 'juanito'@'localhost' IDENTIFIED BY 'banca';
 ```
-5. Cierra tu sesión de MySQL:
+5. Otorga privilegios al usuario `juanito`:
+```
+GRANT ALL PRIVILEGES ON *.* TO 'juanito'@'localhost';
+```
+6. Cierra tu sesión de MySQL:
 ```
 exit;
 ```
-6. Entra a MySQL con el nuevo usuario que acabas de crear:
+7. Entra a MySQL con el nuevo usuario que acabas de crear:
 ```
 mysql.exe -ujuanito -pbanca
 ```
-7. Crea la Base de Datos `baseball`:
+8. Crea la Base de Datos `baseball`:
 ```
 CREATE DATABASE baseball;
 ```
-8. Utiliza la Base de Datos `baseball`:
+9. Utiliza la Base de Datos `baseball`:
 ```
 USE baseball;
 ```
-9. Ejecuta el archivo `dump.sql`:
+10. Ejecuta el archivo `dump.sql`:
 ```
 source dump.sql;
 ```
@@ -153,23 +157,27 @@ mysql -u root -p TuPassword
 ```
 CREATE USER 'juanito'@'localhost' IDENTIFIED BY 'banca';
 ```
-5. Cierra tu sesión de MySQL:
+5. Otorga privilegios al usuario `juanito`:
+```
+GRANT ALL PRIVILEGES ON *.* TO 'juanito'@'localhost';
+```
+6. Cierra tu sesión de MySQL:
 ```
 exit;
 ```
-6. Entra a MySQL con el nuevo usuario que acabas de crear:
+7. Entra a MySQL con el nuevo usuario que acabas de crear:
 ```
 mysql -ujuanito -pbanca
 ```
-7. Crea la Base de Datos `baseball`:
+8. Crea la Base de Datos `baseball`:
 ```
 CREATE DATABASE baseball;
 ```
-8. Utiliza la Base de Datos `baseball`:
+9. Utiliza la Base de Datos `baseball`:
 ```
 USE baseball;
 ```
-9. Ejecuta el archivo `dump.sql`:
+10. Ejecuta el archivo `dump.sql`:
 ```
 source dump.sql;
 ```
