@@ -116,7 +116,7 @@ exit;
 ```
 6. Entra a MySQL con el nuevo usuario que acabas de crear:
 ```
-mysql.exe -u juanito -p banca
+mysql.exe -ujuanito -pbanca
 ```
 7. Crea la Base de Datos `baseball`:
 ```
@@ -159,7 +159,7 @@ exit;
 ```
 6. Entra a MySQL con el nuevo usuario que acabas de crear:
 ```
-mysql -u juanito -pbanca
+mysql -ujuanito -pbanca
 ```
 7. Crea la Base de Datos `baseball`:
 ```
