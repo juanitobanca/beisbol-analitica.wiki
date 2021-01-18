@@ -106,7 +106,7 @@ cd directorioDondeSeEncuentraDump.sql
 ```
 mysql.exe -uroot -pTuPassword
 ```
-4. Crea un nuevo usuario en MySQL:
+4. Crea al usuario `juanito` en MySQL:
 ```
 CREATE USER 'juanito'@'localhost' IDENTIFIED BY 'banca';
 ```
@@ -149,7 +149,7 @@ cd directorioDondeSeEncuentraDump.sql
 ```
 mysql -u root -p TuPassword
 ```
-4. Crea un nuevo usuario en MySQL:
+4. Crea al usuario `juanito` en MySQL:
 ```
 CREATE USER 'juanito'@'localhost' IDENTIFIED BY 'banca';
 ```
