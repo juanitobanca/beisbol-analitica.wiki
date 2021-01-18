@@ -97,42 +97,37 @@ Una vez que hayas instalado el gestor de bases de datos de MySQL y descargado el
 
 1. Abre una [Terminal](https://www.youtube.com/watch?v=3Bo99Q-AMDo). 
 
-2. Identifica el directorio donde hayas descargado el fichero `dump.sql` y en la Terminal dirígete a dicho directorio:
-```
-cd directorioDondeSeEncuentraDump.sql
-```
-
-3. Inicializa el Gestor de Base de Datos MySQL con el usuario `root`:
+2. Inicializa el Gestor de Base de Datos MySQL con el usuario `root`:
 ```
 mysql.exe -uroot -pTuPassword
 ```
-4. Crea al usuario `juanito` en MySQL:
+3. Crea al usuario `juanito` en MySQL:
 ```
 CREATE USER 'juanito'@'localhost' IDENTIFIED BY 'banca';
 ```
-5. Otorga privilegios al usuario `juanito`:
+4. Otorga privilegios al usuario `juanito`:
 ```
 GRANT ALL PRIVILEGES ON *.* TO 'juanito'@'localhost';
 ```
-6. Cierra tu sesión de MySQL:
+5. Cierra tu sesión de MySQL:
 ```
 exit;
 ```
-7. Entra a MySQL con el nuevo usuario que acabas de crear:
+6. Entra a MySQL con el nuevo usuario que acabas de crear:
 ```
 mysql.exe -ujuanito -pbanca
 ```
-8. Crea la Base de Datos `baseball`:
+7. Crea la Base de Datos `baseball`:
 ```
 CREATE DATABASE baseball;
 ```
-9. Utiliza la Base de Datos `baseball`:
+8. Utiliza la Base de Datos `baseball`:
 ```
 USE baseball;
 ```
-10. Ejecuta el archivo `dump.sql`:
+9. Ejecuta el archivo `dump.sql`, recuerda que al hacerlo debes especificar la dirección dónde se encuentra el archivo:
 ```
-source dump.sql;
+source direccionDelArchivo/dump.sql;
 ```
 10. Confirma que en tu pantalla no se muestre ningún error y que puedes ejecutar consultas:
 ```
@@ -145,41 +140,37 @@ GROUP BY 1;
 
 1. Abre una [Terminal](https://www.youtube.com/watch?v=iVTGhoCjGTI). 
 
-2. Identifica el directorio donde hayas descargado el fichero `dump.sql` y en la Terminal dirígete a dicho directorio:
-```
-cd directorioDondeSeEncuentraDump.sql
-```
-3. Inicializa el Gestor de Base de Datos MySQL con el usuario `root`:
+2. Inicializa el Gestor de Base de Datos MySQL con el usuario `root`:
 ```
 mysql -u root -p TuPassword
 ```
-4. Crea al usuario `juanito` en MySQL:
+3. Crea al usuario `juanito` en MySQL:
 ```
 CREATE USER 'juanito'@'localhost' IDENTIFIED BY 'banca';
 ```
-5. Otorga privilegios al usuario `juanito`:
+4. Otorga privilegios al usuario `juanito`:
 ```
 GRANT ALL PRIVILEGES ON *.* TO 'juanito'@'localhost';
 ```
-6. Cierra tu sesión de MySQL:
+5. Cierra tu sesión de MySQL:
 ```
 exit;
 ```
-7. Entra a MySQL con el nuevo usuario que acabas de crear:
+6. Entra a MySQL con el nuevo usuario que acabas de crear:
 ```
 mysql -ujuanito -pbanca
 ```
-8. Crea la Base de Datos `baseball`:
+7. Crea la Base de Datos `baseball`:
 ```
 CREATE DATABASE baseball;
 ```
-9. Utiliza la Base de Datos `baseball`:
+8. Utiliza la Base de Datos `baseball`:
 ```
 USE baseball;
 ```
-10. Ejecuta el archivo `dump.sql`:
+9. Ejecuta el archivo `dump.sql`, recuerda que al hacerlo debes especificar la dirección dónde se encuentra el archivo:
 ```
-source dump.sql;
+source direccionDelArchivo/dump.sql;
 ```
 10. Confirma que en tu pantalla no se muestre ningún error y que puedes ejecutar consultas:
 ```
