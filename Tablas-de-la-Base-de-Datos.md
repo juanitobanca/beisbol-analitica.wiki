@@ -13,34 +13,36 @@ Esta tabla contiene el *historial de acciones realizadas durante un partido*. In
 * Tipo de Objeto: Tabla
 
 #### Llave Primaria
-| Nombre         | Dato    | Longitud | Not-null  | Comentarios            |
-| -------------- | :------ | -------- | --------- | ---------------------- |
+| Nombre      | Columna    | Not-null  | Comentarios            |
+| ----------- | :--------- | --------- | ---------------------- |
+| game        | gamePk     |           | |
+| game        | atBatIndex |           | |
 
 #### Columnas
 | Nombre         | Dato    | Longitud | Not-null  | Comentarios            |
 | -------------- | :------ | -------- | --------- | ---------------------- |
-| gamePk         | int     |          |           |                        |
-| inning         | int     |          |           |                        |
+| gamePk         | int     | 10       |           |                        |
+| inning         | int     | 10       |           |                        |
 | halfInning     | varchar | 15       |           |                        |
-| pitchingTeamId | int     |          |           |                        |
-| battingTeamId  | int     |          |           |                        |
-| atBatIndex     | int     |          |           |                        |
-| playIndex      | int     |          |           |                        |
-| playerId       | int     |          |           |                        |
-| startOuts      | int     |          |           |                        |
-| endOuts        | int     |          |           |                        |
-| startBalls     | int     |          |           |                        |
-| startStrikes   | int     |          |           |                        |
-| endBalls       | int     |          |           |                        |
-| endStrikes     | int     |          |           |                        |
-| hasReview      | tinyint | 1        |           |                        |
-| isScoringPlay  | tinyint | 1        |           |                        |
-| runsInPlay     | tinyint | 1        |           |                        |
-| awayScore      | int     |          |           |                        |
-| homeScore      | int     |          |           |                        |
+| pitchingTeamId | int     | 10       |           |                        |
+| battingTeamId  | int     | 10       |           |                        |
+| atBatIndex     | int     | 10       |           |                        |
+| playIndex      | int     | 10       |           |                        |
+| playerId       | int     | 10       |           |                        |
+| startOuts      | int     | 10       |           |                        |
+| endOuts        | int     | 10       |           |                        |
+| startBalls     | int     | 10       |           |                        |
+| startStrikes   | int     | 10       |           |                        |
+| endBalls       | int     | 10       |           |                        |
+| endStrikes     | int     | 10       |           |                        |
+| hasReview      | tinyint | 3        |           |                        |
+| isScoringPlay  | tinyint | 3        |           |                        |
+| runsInPlay     | tinyint | 3        |           |                        |
+| awayScore      | int     | 10       |           |                        |
+| homeScore      | int     | 10       |           |                        |
 | event          | varchar | 50       |           |                        |
 | eventType      | varchar | 50       |           |                        |
-| battingOrder   | int     |          |           |                        |
+| battingOrder   | int     | 10       |           |                        |
 | positionAbbrev | varchar | 10       |           |                        |
 | injuryType     | varchar | 50       |           |                        |
 | description    | varchar | 700      |           |                        |
@@ -55,24 +57,24 @@ Contiene el historial de apariciones al plato de un partido. Incluye el resultad
 #### Columnas
 | Nombre         | Dato    | Longitud | Not-null  | Comentarios            |
 | -------------- | :------ | -------- | --------- | ---------------------- |
-| gamePk         | int     |          |           |                        |
-| inning         | int     |          |           |                        | 
-| halfInning     | varchar | 15       |           |                        |
-| atBatIndex     | int     |          |           |                        |
-| battingTeamId  | int     |          |           |                        |
-| pitchingTeamId | int     |          |           |                        |
-| startOuts      | int     |          |           |                        |
-| endOuts        | int     |          |           |                        |
-| endBalls       | int     |          |           |                        |
-| endStrikes     | int     |          |           |                        |
-| batterId       | int     |          |           |                        |
-| pitcherId      | int     |          |           |                        |
-| hasOut         | tinyint | 1        |           |                        |
-| hasReview      | tinyint | 1        |           |                        |
-| isScoringPlay  | tinyint | 1        |           |                        |
-| rbi            | int     |          |           |                        |
-| awayScore      | int     |          |           |                        |
-| homeScore      | int     |          |           |                        |
+| gamePk         | int     | 10       | Yes       |                        |
+| inning         | int     | 10       |           |                        |
+| halfInning     | varchar2| 15       |           |                        |
+| atBatIndex     | int     | 10       | Yes       |                        |
+| battingTeamId  | int     | 10       |           |                        |
+| pitchingTeamId | int     | 10       |           |                        |
+| startOuts      | int     | 10       |           |                        |
+| endOuts        | int     | 10       |           |                        |
+| endBalls       | int     | 10       |           |                        |
+| endStrikes     | int     | 10       |           |                        |
+| batterId       | int     | 10       |           |                        |
+| pitcherId      | int     | 10       |           |                        |
+| hasOut         | tinyint | 3        |           |                        |
+| hasReview      | tinyint | 3        |           |                        |
+| isScoringPlay  | tinyint | 3        |           |                        |
+| rbi            | int     | 10       |           |                        |
+| awayScore      | int     | 10       |           |                        |
+| homeScore      | int     | 10       |           |                        |
 | event          | varchar | 100      |           |                        |
 | eventType      | varchar | 100      |           |                        |
 | batSide        | varchar | 1        |           |                        |
@@ -306,6 +308,15 @@ Historial de los pickoffs que se llevaron a cabo en un partido.
 #### Columnas
 | Nombre         | Dato    | Longitud | Not-null  | Comentarios            |
 | -------------- | :------ | -------- | --------- | ---------------------- |
+| gamePk         | int     |          |           |                        |
+| atBatIndex     | int     |          |           |                        |
+| playIndex      | int     |          |           |                        |
+| outs           | int     |          |           |                        |
+| balls          | int     |          |           |                        |
+| strikes        | int     |          |           |                        |
+| fromCatcher    | varchar | 1        |           |                        |
+| hasReview      | varchar | 1        |           |                        |
+| baseCode       | int     |          |           |                        |
 
 ---
 ### pitches
@@ -317,6 +328,42 @@ Historial de todos los picheos que se lanzaron a lo largo de un partido. Incluye
 #### Columnas
 | Nombre         | Dato    | Longitud | Not-null  | Comentarios            |
 | -------------- | :------ | -------- | --------- | ---------------------- |
+| gamePk	 | int	   | 10       |           |                        |
+| atBatIndex	 | int	   | 10       |           |                        |
+playIndex	 | int	   | 10       |           |                        |
+inning	         | int	   | 10       |           |                        |
+halfInning	 | varchar | 15	      |           |                        |
+battingTeamId	 | int	   | 10       |           |                        |
+pitchingTeamId	 | int	   | 10       |           |                        |
+batterId	 | int	   | 10       |           |                        |
+pitcherId	 | int	   | 10       |           |                        |
+pitchNumber	 | int	   | 10       |           |                        |
+startBalls	 | int	   | 10       |           |                        |
+startStrikes	 | int	   | 10       |           |                        |
+endBalls	 | int	   | 10       |           |                        |
+endStrikes	 | int	   | 10       |           |                        |
+callCode         | varchar | 2        |           |                        |
+callDescription	 | varchar | 50       |           |                        |
+callDescription2 | varchar | 50       |           |                        |
+code	         | varchar | 2        |           |                        |
+isInPlay	 | tinyint | 3        |           |                        |
+isStrike	 | tinyint | 3        |           |                        |
+isBall	         | tinyint | 3        |           |                        |
+typeCode	 | varchar | 100      |           |                        |
+typeDescription	 | varchar | 100      |           |                        |
+hasReview	 | tinyint | 3        |           |                        |
+runnerGoing	 | tinyint | 3        |           |                        |
+strikeZoneTop	 | double  | 22       |           |                        |
+strikeZoneBottom | double  | 22       |           |                        |
+x	         | double  | 22       |           |                        |
+y	         | double  | 22       |           |                        |
+x0	         | double  | 22       |           |                        |
+y0	         | double  | 22       |           |                        |
+trajectory	 | varchar | 100      |           |                        |
+hardness	 | varchar | 100      |           |                        |
+location	 | int	   | 10       |           |                        |
+coordX	         | double  | 22       |           |                        |
+coordY	         | double  | 22       |           |                        |
 
 ---
 ### players
@@ -328,6 +375,18 @@ Todos los jugadores que han participado en algún partido contenido en la Base d
 #### Columnas
 | Nombre         | Dato    | Longitud | Not-null  | Comentarios            |
 | -------------- | :------ | -------- | --------- | ---------------------- |
+| playerId	 | int	   | 10       |           |                        |
+| firstName	 | varchar | 100      |           |                        |
+| lastName	 | varchar | 100      |           |                        |
+| birthDate	 | varchar | 100      |           |                        |
+| birthCity	 | varchar | 100      |           |                        |
+| birthStateProvince| varchar | 100   |           |                        |
+| birthCountry	 | varchar | 100      |           |                        |
+| strikeZoneTop	 | double | 22        |           |                        |
+| strikeZoneBottom| double | 22       |           |                        |
+| positionAbbrev | varchar | 10       |           |                        |
+| batSide	 | varchar | 10       |           |                        |
+| pitchHand	 | varchar | 10       |           |                        |
 
 ---
 ### runners
@@ -339,6 +398,27 @@ Historial de movimiento de los corredores a lo largo de un partido.
 #### Columnas
 | Nombre         | Dato    | Longitud | Not-null  | Comentarios            |
 | -------------- | :------ | -------- | --------- | ---------------------- |
+| gamePk	 | int	   | 10       |           |                        |
+| inning	 | int	   | 10       |           |                        |
+| halfInning	 | varchar | 15       |           |                        |
+| pitchingTeamId | int	   | 10       |           |                        |
+| battingTeamId	 | int	   | 10       |           |                        |
+| atBatIndex	 | int	   | 10       |           |                        |
+| playIndex	 | int	   | 10       |           |                        |
+| event	         | varchar | 100      |           |                        |	
+| eventType	 | varchar | 100      |           |                        |	
+| isScoringPlay	 | tinyint | 3        |           |                        |
+| movementReason | varchar | 100      |           |                        |	
+| rbi	         | tinyint | 3        |           |                        |
+| responsiblePitcherId|int | 10       |           |                        |
+| runnerId	 | int	   | 10       |           |                        |
+| start	         | varchar | 10       |           |                        |
+| end	         | varchar | 10       |           |                        |
+| isOut	         | tinyint | 3        |           |                        |
+| outBase	 | varchar | 10       |           |                        |
+| outNumber	 | int	   | 10       |           |                        |
+| earned	 | tinyint | 3        |           |                        |
+|teamUnearned	 | tinyint | 3        |           |                        |
 
 ---
 ### teams
@@ -350,6 +430,19 @@ Todos los equipo que han participado en algún partido contenido en la Base de D
 #### Columnas
 | Nombre         | Dato    | Longitud | Not-null  | Comentarios            |
 | -------------- | :------ | -------- | --------- | ---------------------- |
+| leagueId	| varchar  | 10       |           |                        |
+| divisionId	| int	   | 10       |           |                        |
+| seasonId	| varchar  | 20       |           |                        |
+| teamId	| int	   | 10       |           |                        |
+| venueId	| int	   | 10       |           |                        |
+| teamAbbreviation|varchar | 10       |           |                        |
+| teamCode	| varchar  | 10       |           |                        |
+| teamShortName	| varchar  | 100      |           |                        |
+| teamFullName	| varchar  | 100      |           |                        |
+| teamName	| varchar  | 100      |           |                        |
+| leagueName	| varchar  | 100      |           |                        |
+| venueName	| varchar  | 100      |           |                        |
+| locationName	| varchar  | 100      |           |                        |
 
 
 ## Vistas
