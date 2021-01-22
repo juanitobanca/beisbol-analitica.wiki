@@ -24,7 +24,7 @@ source direccionDelArchivo/nombreDelArchivo.sql;
 2. Haz click en File.
 3. Haz click en Open SQL Script.
 4. Da click en Execute( Relámpago amarillo ).
-5. Repite los pasos 1 a 5 para cada archivo u objeto que desees instalar.
+5. Repite los pasos 2 a 4 para cada archivo u objeto que desees instalar.
 
 Si no te ha quedado claro como instalar los objetos desde MySQL Workbench, te invitamos a seguir los pasos que se explican en el siguiente video:
 
