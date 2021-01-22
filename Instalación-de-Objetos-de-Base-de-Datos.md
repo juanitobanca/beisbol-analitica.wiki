@@ -5,7 +5,7 @@
 
 
 ## <a id="intro"></a>Introducción.
-Este documento describe la serie de pasos que un usuario debe seguir a fin de instalar objetos de la Base de Datos(veáse paquetes, funciones y tablas) que se encuentran en versión de prueba y/o desarrollo. La instalación puede llevarse a cabo desde MySQL Workbench o desde una Línea de Comandos(Terminal). Recomendamos que antes de seguir esta guía, primero se instale Github Desktop y se instale el repositorio de código.
+Este documento describe la serie de pasos que un usuario debe seguir a fin de instalar objetos de la Base de Datos(paquetes, funciones y tablas) que se encuentran en versión de prueba y/o desarrollo. La instalación puede llevarse a cabo desde MySQL Workbench o desde una Línea de Comandos(Terminal). Recomendamos que antes de seguir esta guía, primero se instale Github Desktop y se instale el repositorio de código.
 
 ## <a id="terminal"></a>Instalación desde la Línea de Comandos.
 
