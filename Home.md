@@ -12,4 +12,4 @@ Además, si te interesa a colaborar con el proyecto te recomendamos que instales
 1. [Instalación de Github Desktop.]
 2. [Descarga del Repositorio de Código.]
 3. [Instalación de Objetos de Base de Datos.](https://github.com/andres-alvarado/beisbol-analitica/wiki/Instalaci%C3%B3n-de-Objetos-de-Base-de-Datos)
-4. [Ejecución de Procedimientos.]
+4. [Ejecución de Procedimientos.](https://github.com/andres-alvarado/beisbol-analitica/wiki/Ejecuci%C3%B3n-de-Procedimientos)
