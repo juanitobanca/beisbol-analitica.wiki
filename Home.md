@@ -7,7 +7,9 @@ Una vez instalada la Base de Datos y MySQL Workbench, te invitamos a que te fami
 
 1. [Estructura de la Base de Datos.](https://github.com/andres-alvarado/beisbol-analitica/wiki/Estructura-de-la-Base-de-Datos.)
 
-Además, si te interesa a colaborar con el proyecto te recomendamos que instales GitHub Desktop y descargues el repositorio de código que utilizamos para llevar a cabo los cálculos que se alojan en la Base de Datos:
+Además, si te interesa a colaborar con el proyecto te recomendamos que instales GitHub Desktop, descargues el repositorio de código que utilizamos para llevar a cabo los distintos cálculos que se alojan en la Base de Datos y aprendas a instalar objetos de Bases de Datos:
 
 1. [Instalación de Github Desktop.]
 2. [Descarga del Repositorio de Código.]
+3. [Instalación de Objetos de Base de Datos.]
+4. [Ejecución de Procedimientos.]
