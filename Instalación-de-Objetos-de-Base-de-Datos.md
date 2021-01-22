@@ -1,7 +1,7 @@
 ## Tabla de Contenido
 1. [Introducción.](#intro)
 2. [Instalación desde la Línea de Comandos.](#terminal)
-3. [Instalación desde la Línea de Comandos.](#workbench)
+3. [Instalación desde MySQL Workbench.](#workbench)
 
 
 ## <a id="intro"></a>Introducción.
