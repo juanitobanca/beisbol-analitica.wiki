@@ -28,5 +28,5 @@ source direccionDelArchivo/nombreDelArchivo.sql;
 
 Si no te ha quedado claro como instalar los objetos desde MySQL Workbench, te invitamos a seguir los pasos que se explican en el siguiente video:
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/yIp_6VzH3eM/0.jpg "Instalar Objetos desde MySQL Workbench")](https://www.youtube.com/watch?v=yIp_6VzH3eM
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/yIp_6VzH3eM/0.jpg "Instalar Objetos desde MySQL Workbench")](https://www.youtube.com/watch?v=yIp_6VzH3eM)
 
