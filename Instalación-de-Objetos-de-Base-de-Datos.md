@@ -13,7 +13,7 @@ Este documento describe la serie de pasos que un usuario debe seguir a fin de in
 ```
 mysql -ujuanito -pbanca
 ```
-2. Ejecuta el comando `source` sobre el archivo que deseas instalar. Recuerda que cada archivo contiene únicamente un objeto de Base de Datos, por lo que tendrás que repetir este paso por cada archivo u objeto que desees instalar:
+2. Ejecuta el comando `source` sobre el archivo que deseas instalar. Repite este paso para cada archivo u objeto que desees instalar.
 ```
 source direccionDelArchivo/nombreDelArchivo.sql;
 ```
