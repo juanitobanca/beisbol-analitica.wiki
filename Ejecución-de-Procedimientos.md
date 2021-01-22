@@ -23,9 +23,16 @@ mysql -ujuanito -pbanca
 ```
 USE baseball;
 ```
-3. Ejecuta el comando `call`:
+3. Ejecuta el comando `call` para el procedimiento que desees.:
 ```
 CALL rem_run_expectancy_matrix( 'majorLeagueId,seasonId,venueId', 0, 0, @insert_stmt );
 ```
 
 ## <a id="workbench"></a>Ejecutando Paquetes desde MySQL Workbench.
+
+1. Abre MySQL Workbench y conéctate a la Base de Datos.
+2. Escribe el comando `call` para el procedimiento que desees:
+```
+CALL rem_run_expectancy_matrix( 'majorLeagueId,seasonId,venueId', 0, 0, @insert_stmt );
+```
+3. Da click en Execute( Relámpago amarillo ).
