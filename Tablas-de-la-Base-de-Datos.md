@@ -73,8 +73,8 @@ Contiene el historial de apariciones al plato de un partido. Incluye el resultad
 | homeScore      | int     | 10       |           | Por confirmar.                        |
 | event          | varchar | 100      |           | Resultado del atBat.                       |
 | eventType      | varchar | 100      |           | Resultado del atBat.                        |
-| batSide        | varchar | 1        |           |                        |
-| pitchHand      | varchar | 1        |           |                        |
+| batSide        | varchar | 1        |           | Lateralidad del bateador.                       |
+| pitchHand      | varchar | 1        |           | Lateralidad del lanzador.                       |
 | description    | varchar | 700      |           | Descripción de la jugada desencadenada de la aparición al plato.                       |
 
 ---
