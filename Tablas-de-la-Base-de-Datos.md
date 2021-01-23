@@ -32,8 +32,8 @@ Esta tabla contiene el *historial de acciones realizadas durante un partido*. In
 | endOuts        | int     | 10       |           | Número de Outs en el inning al terminar la acción.                       |
 | endBalls       | int     | 10       |           | Número de Bolas en el atBat al terminar la acción.                       |
 | endStrikes     | int     | 10       |           | Número de Strikes en el atBat al terminar la acción.                        |
-| hasReview      | tinyint | 3        |           | Verdadero o Falso: La acción estuva sujeta a revisión.                       |
-| isScoringPlay  | tinyint | 3        |           | Verdadero o Falso: Se anotaron carreras en el desarrollo de la acción.                          |
+| hasReview      | tinyint | 3        |           | `Verdadero o Falso`: La acción estuvo sujeta a revisión.                       |
+| isScoringPlay  | tinyint | 3        |           | `Verdadero o Falso`: Se anotaron carreras en el desarrollo de la acción.                          |
 | awayScore      | int     | 10       |           | Puntaje del equipo visitante al terminar la acción.                       |
 | homeScore      | int     | 10       |           | Puntaje del equipo de casa al terminar la acción.                         |
 | event          | varchar | 50       |           | Tipo de acción.                       |
@@ -66,8 +66,8 @@ Contiene el historial de apariciones al plato de un partido. Incluye el resultad
 | batterId       | int     | 10       |           | ID del bateador.                       |
 | pitcherId      | int     | 10       |           | ID del lanzador.                       |
 | hasOut         | tinyint | 3        |           | Por confirmar.                       |
-| hasReview      | tinyint | 3        |           | Verdadero o Falso: La jugada desencadenada de la aparición al plato estuvo sujeta a revisión.                       |
-| isScoringPlay  | tinyint | 3        |           | Verdadero o Falso: Se anotaron carreras en la jugada desencadenada de la aparición al plato.
+| hasReview      | tinyint | 3        |           | `Verdadero o Falso`: La jugada desencadenada de la aparición al plato estuvo sujeta a revisión.                       |
+| isScoringPlay  | tinyint | 3        |           | `Verdadero o Falso`: Se anotaron carreras en la jugada desencadenada de la aparición al plato.
 | rbi            | int     | 10       |           | Carreras empujadas por el bateador.                       |
 | awayScore      | int     | 10       |           | Por confirmar.                       |
 | homeScore      | int     | 10       |           | Por confirmar.                        |
@@ -106,7 +106,7 @@ Contiene el historial de las acciones de los fielders durante un partido. Incluy
 | atBatIndex     | int     |          |           | ID del atBat.                       |
 | playerId       | int     |          |           | ID del jugador defensivo.                       |
 | positionAbbrev | varchar | 10       |           | Posición del jugador defensivo.                       |
-| credit         | varchar | 30       |           | Tipo de acción realizada por el jugador defensivo: error, putout, asistencias, etc.                       |
+| credit         | varchar | 30       |           | Tipo de acción realizada por el jugador defensivo.                       |
 
 ---
 ### game_player_batting_stats
@@ -120,7 +120,7 @@ Métricas ofensivas de cada bateador/corredor que actuó en un partido.
 | -------------- | :------ | -------- | --------- | ---------------------- |
 | gamePk         | int     |          |           | ID del partido.                        |
 | teamId         | int     |          |           | ID del equipo.                       |
-| teamType       | varchar | 10       |           | Tipo de Equipo: home o away.                       |
+| teamType       | varchar | 10       |           | Tipo de Equipo: `home o away`.                       |
 | playerId       | int     |          |           | ID del jugador.                       |
 | atBats         | int     |          |           |                        |
 | walks          | int     |          |           |                        |
