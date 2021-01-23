@@ -87,10 +87,10 @@ Contiene el orden al bat de los equipos que se enfrentan en un partido.
 #### Columnas
 | Nombre         | Dato    | Longitud | Not-null  | Comentarios            |
 | -------------- | :------ | -------- | --------- | ---------------------- |
-| gamePk         | int     |          |           |                        |
-| teamId         | int     |          |           |                        |
-| playerId       | int     |          |           |                        |
-| battingOrder   | int     |          |           |                        |
+| gamePk         | int     |          |           | ID del partido.                       |
+| teamId         | int     |          |           | ID del equipo.                       |
+| playerId       | int     |          |           | ID del jugador.                       |
+| battingOrder   | int     |          |           | Posición del jugador en el órden al bat.                       |
 
 ---
 ### fielding_credits
@@ -102,11 +102,11 @@ Contiene el historial de las acciones de los fielders durante un partido. Incluy
 #### Columnas
 | Nombre         | Dato    | Longitud | Not-null  | Comentarios            |
 | -------------- | :------ | -------- | --------- | ---------------------- |
-| gamePk         | int     |          |           |                        |
-| atBatIndex     | int     |          |           |                        |
-| playerId       | int     |          |           |                        |
-| positionAbbrev | varchar | 10       |           |                        |
-| credit         | varchar | 30       |           |                        |
+| gamePk         | int     |          |           | ID del partido.                        |
+| atBatIndex     | int     |          |           | ID del atBat.                       |
+| playerId       | int     |          |           | ID del jugador defensivo.                       |
+| positionAbbrev | varchar | 10       |           | Posición del jugador defensivo.                       |
+| credit         | varchar | 30       |           | Tipo de acción: Error, putout, asistencias, etc.                       |
 
 ---
 ### game_player_batting_stats
