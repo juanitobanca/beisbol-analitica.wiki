@@ -23,7 +23,7 @@ Esta tabla contiene el *historial de acciones realizadas durante un partido*. In
 | -------------- | :------ | -------- | --------- | ---------------------- |
 | gamePk         | int     | 10       |           | ID del partido.                     |
 | inning         | int     | 10       |           | Inning.                       |
-| halfInning     | varchar | 15       |           | Parte del inning.                       |
+| halfInning     | varchar | 15       |           | Parte del inning: top o bottom.                       |
 | pitchingTeamId | int     | 10       |           | ID del equipo a la defensiva.                        |
 | battingTeamId  | int     | 10       |           | ID del equipo a la ofensiva.                            |
 | atBatIndex     | int     | 10       |           | ID del atBat.                      |
@@ -53,29 +53,29 @@ Contiene el historial de apariciones al plato de un partido. Incluye el resultad
 #### Columnas
 | Nombre         | Dato    | Longitud | Not-null  | Comentarios            |
 | -------------- | :------ | -------- | --------- | ---------------------- |
-| gamePk         | int     | 10       | Yes       |                        |
-| inning         | int     | 10       |           |                        |
-| halfInning     | varchar2| 15       |           |                        |
-| atBatIndex     | int     | 10       | Yes       |                        |
-| battingTeamId  | int     | 10       |           |                        |
-| pitchingTeamId | int     | 10       |           |                        |
-| startOuts      | int     | 10       |           |                        |
-| endOuts        | int     | 10       |           |                        |
-| endBalls       | int     | 10       |           |                        |
-| endStrikes     | int     | 10       |           |                        |
-| batterId       | int     | 10       |           |                        |
-| pitcherId      | int     | 10       |           |                        |
-| hasOut         | tinyint | 3        |           |                        |
-| hasReview      | tinyint | 3        |           |                        |
-| isScoringPlay  | tinyint | 3        |           |                        |
-| rbi            | int     | 10       |           |                        |
-| awayScore      | int     | 10       |           |                        |
-| homeScore      | int     | 10       |           |                        |
-| event          | varchar | 100      |           |                        |
-| eventType      | varchar | 100      |           |                        |
+| gamePk         | int     | 10       | Yes       | ID del partido.                     |
+| inning         | int     | 10       |           | Inning.                       |
+| halfInning     | varchar | 15       |           | Parte del inning: top o bottom.                       |
+| atBatIndex     | int     | 10       | Yes       | ID del atBat.                        |
+| battingTeamId  | int     | 10       |           | ID del equipo a la ofensiva.                        |
+| pitchingTeamId | int     | 10       |           | ID del equipo a la defensiva.                       |
+| startOuts      | int     | 10       |           | Número de Outs en el inning al iniciar la aparición al plato.                        |
+| endOuts        | int     | 10       |           | Número de Outs en el inning al terminar la aparición al plato.                        |
+| endBalls       | int     | 10       |           | Número de Bolas al terminar el atBat.                      |
+| endStrikes     | int     | 10       |           | Número de Strikes al terminar el atBat.                         |
+| batterId       | int     | 10       |           | ID del bateador.                       |
+| pitcherId      | int     | 10       |           | ID del lanzador.                       |
+| hasOut         | tinyint | 3        |           | Por confirmar.                       |
+| hasReview      | tinyint | 3        |           | Verdadero o Falso: La jugada desencadenada de la aparición al plato estuvo sujeta a revisión.                       |
+| isScoringPlay  | tinyint | 3        |           | Verdadero o Falso: Se anotaron carreras en la jugada desencadenada de la aparición al plato.
+| rbi            | int     | 10       |           | Carreras empujadas por el bateador.                       |
+| awayScore      | int     | 10       |           | Por confirmar.                       |
+| homeScore      | int     | 10       |           | Por confirmar.                        |
+| event          | varchar | 100      |           | Resultado del atBat.                       |
+| eventType      | varchar | 100      |           | Resultado del atBat.                        |
 | batSide        | varchar | 1        |           |                        |
 | pitchHand      | varchar | 1        |           |                        |
-| description    | varchar | 700      |           |                        |
+| description    | varchar | 700      |           | Descripción de la jugada desencadenada de la aparición al plato.                       |
 
 ---
 ### batting_orders
