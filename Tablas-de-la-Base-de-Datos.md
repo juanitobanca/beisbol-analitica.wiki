@@ -15,8 +15,8 @@ Esta tabla contiene el *historial de acciones realizadas durante un partido*. In
 #### Llave Primaria
 | Nombre      | Columna    | Not-null  | Comentarios            |
 | ----------- | :--------- | --------- | ---------------------- |
-| game        | gamePk     |           | |
-| game        | atBatIndex |           | |
+| game        | gamePk     |           | Identificador unico de un partido.|
+| game        | atBatIndex |           | Identificador unico de un atBat ocurrido en un partido.|
 
 #### Columnas
 | Nombre         | Dato    | Longitud | Not-null  | Comentarios            |
