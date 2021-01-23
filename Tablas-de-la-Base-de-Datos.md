@@ -106,7 +106,7 @@ Contiene el historial de las acciones de los fielders durante un partido. Incluy
 | atBatIndex     | int     |          |           | ID del atBat.                       |
 | playerId       | int     |          |           | ID del jugador defensivo.                       |
 | positionAbbrev | varchar | 10       |           | Posición del jugador defensivo.                       |
-| credit         | varchar | 30       |           | Tipo de acción realizada por el jugador defensivo: Error, putout, asistencias, etc.                       |
+| credit         | varchar | 30       |           | Tipo de acción realizada por el jugador defensivo: error, putout, asistencias, etc.                       |
 
 ---
 ### game_player_batting_stats
