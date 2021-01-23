@@ -3,11 +3,11 @@ Bienvenid@ a Béisbol Analítica! Si deseas instalar la Base de Datos para las L
 1. [Instalación de la Base de Datos.](https://github.com/andres-alvarado/beisbol-analitica/wiki/Instalaci%C3%B3n-de-la-Base-de-Datos.)
 2. [Conectándose a la Base de Datos.](https://github.com/andres-alvarado/beisbol-analitica/wiki/Conect%C3%A1ndose-a-la-Base-de-Datos.)
 
-Una vez instalada la Base de Datos y MySQL Workbench, te invitamos a que te familiarices con los contenidos de la Base de Datos:
+Si te interesa conocer más acerca de la información que hemos recolectado para ti, te invitamos a que te familiarices con los contenidos de la Base de Datos:
 
 1. [Estructura de la Base de Datos.](https://github.com/andres-alvarado/beisbol-analitica/wiki/Estructura-de-la-Base-de-Datos.)
 
-Además, si te interesa colaborar con el proyecto te recomendamos que instales GitHub Desktop, descargues el repositorio de código y aprendas a instalar y ejecutar objetos de Bases de Datos:
+Si te interesa colaborar con el proyecto te recomendamos que instales GitHub Desktop, descargues el repositorio de código y aprendas a instalar y ejecutar objetos de Bases de Datos:
 
 1. [Instalación de Github Desktop.]
 2. [Descarga del Repositorio de Código.]
