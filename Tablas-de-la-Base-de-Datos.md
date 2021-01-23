@@ -15,28 +15,25 @@ Esta tabla contiene el *historial de acciones realizadas durante un partido*. In
 #### Llave Primaria
 | Nombre      | Columna    | Not-null  | Comentarios            |
 | ----------- | :--------- | --------- | ---------------------- |
-| game        | gamePk     |           | Identificador unico de un partido.|
-| game        | atBatIndex |           | Identificador unico de un atBat ocurrido en un partido.|
+| game        | gamePk     |           | ID del partido.|
+| game        | atBatIndex |           | ID del atBat ocurrido en un partido.|
 
 #### Columnas
 | Nombre         | Dato    | Longitud | Not-null  | Comentarios            |
 | -------------- | :------ | -------- | --------- | ---------------------- |
-| gamePk         | int     | 10       |           |                        |
-| inning         | int     | 10       |           |                        |
-| halfInning     | varchar | 15       |           |                        |
-| pitchingTeamId | int     | 10       |           |                        |
-| battingTeamId  | int     | 10       |           |                        |
-| atBatIndex     | int     | 10       |           |                        |
-| playIndex      | int     | 10       |           |                        |
-| playerId       | int     | 10       |           |                        |
-| startOuts      | int     | 10       |           |                        |
-| endOuts        | int     | 10       |           |                        |
-| startBalls     | int     | 10       |           |                        |
-| startStrikes   | int     | 10       |           |                        |
-| endBalls       | int     | 10       |           |                        |
-| endStrikes     | int     | 10       |           |                        |
-| hasReview      | tinyint | 3        |           |                        |
-| isScoringPlay  | tinyint | 3        |           |                        |
+| gamePk         | int     | 10       |           | ID del partido.                     |
+| inning         | int     | 10       |           | Inning.                       |
+| halfInning     | varchar | 15       |           | Parte del inning.                       |
+| pitchingTeamId | int     | 10       |           | ID del equipo a la defensiva.                        |
+| battingTeamId  | int     | 10       |           | ID del equipo a la ofensiva.                            |
+| atBatIndex     | int     | 10       |           | ID del atBat.                      |
+| playIndex      | int     | 10       |           | ID de la jugada dentro del atBat.                       |
+| playerId       | int     | 10       |           | ID del jugador que realizó la acción.                       |
+| endOuts        | int     | 10       |           | Número de Outs en el inning al terminar la acción.                       |
+| endBalls       | int     | 10       |           | Número de Bolas en el atBat al terminar la acción.                       |
+| endStrikes     | int     | 10       |           | Número de Strikes en el atBat al terminar la acción.                        |
+| hasReview      | tinyint | 3        |           | Verdadero o Falso: La acción estuva sujeta a revisión.                       |
+| isScoringPlay  | tinyint | 3        |           | Verdadero o Falso: Se anotaron carreras en el desarrollo de la acción.                          |
 | runsInPlay     | tinyint | 3        |           |                        |
 | awayScore      | int     | 10       |           |                        |
 | homeScore      | int     | 10       |           |                        |
