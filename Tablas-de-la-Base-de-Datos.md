@@ -118,10 +118,10 @@ Métricas ofensivas de cada bateador/corredor que actuó en un partido.
 #### Columnas
 | Nombre         | Dato    | Longitud | Not-null  | Comentarios            |
 | -------------- | :------ | -------- | --------- | ---------------------- |
-| gamePk         | int     |          |           |                        |
-| teamId         | int     |          |           |                        |
-| teamType       | varchar | 10       |           |                        |
-| playerId       | int     |          |           |                        |
+| gamePk         | int     |          |           | ID del partido.                        |
+| teamId         | int     |          |           | ID del equipo.                       |
+| teamType       | varchar | 10       |           | Tipo de Equipo: home o away.                       |
+| playerId       | int     |          |           | ID del jugador.                       |
 | atBats         | int     |          |           |                        |
 | walks          | int     |          |           |                        |
 | catchersInterference |int|          |           |                        |
