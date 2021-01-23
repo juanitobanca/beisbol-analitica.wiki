@@ -36,8 +36,8 @@ Esta tabla contiene el *historial de acciones realizadas durante un partido*. In
 | isScoringPlay  | tinyint | 3        |           | Verdadero o Falso: Se anotaron carreras en el desarrollo de la acción.                          |
 | awayScore      | int     | 10       |           | Puntaje del equipo visitante al terminar la acción.                       |
 | homeScore      | int     | 10       |           | Puntaje del equipo de casa al terminar la acción.                         |
-| event          | varchar | 50       |           | Tipo de acción realizada.                       |
-| eventType      | varchar | 50       |           | Tipo de acción realizada.                       |
+| event          | varchar | 50       |           | Tipo de acción.                       |
+| eventType      | varchar | 50       |           | Tipo de acción.                       |
 | battingOrder   | int     | 10       |           | Por confirmar.                       |
 | positionAbbrev | varchar | 10       |           | Por confirmar.                     |
 | injuryType     | varchar | 50       |           | En caso de que la acción sea una lesión, tipo de lesión.                    |
