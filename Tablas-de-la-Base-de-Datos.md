@@ -34,15 +34,14 @@ Esta tabla contiene el *historial de acciones realizadas durante un partido*. In
 | endStrikes     | int     | 10       |           | Número de Strikes en el atBat al terminar la acción.                        |
 | hasReview      | tinyint | 3        |           | Verdadero o Falso: La acción estuva sujeta a revisión.                       |
 | isScoringPlay  | tinyint | 3        |           | Verdadero o Falso: Se anotaron carreras en el desarrollo de la acción.                          |
-| runsInPlay     | tinyint | 3        |           |                        |
-| awayScore      | int     | 10       |           |                        |
-| homeScore      | int     | 10       |           |                        |
-| event          | varchar | 50       |           |                        |
-| eventType      | varchar | 50       |           |                        |
-| battingOrder   | int     | 10       |           |                        |
-| positionAbbrev | varchar | 10       |           |                        |
-| injuryType     | varchar | 50       |           |                        |
-| description    | varchar | 700      |           |                        |
+| awayScore      | int     | 10       |           | Puntaje del equipo visitante al terminar la acción.                       |
+| homeScore      | int     | 10       |           | Puntaje del equipo de casa al terminar la acción.                         |
+| event          | varchar | 50       |           | Tipo de acción realizada.                       |
+| eventType      | varchar | 50       |           | Tipo de acción realizada.                       |
+| battingOrder   | int     | 10       |           | Por confirmar.                       |
+| positionAbbrev | varchar | 10       |           | Por confirmar.                     |
+| injuryType     | varchar | 50       |           | En caso de que la acción sea una lesión, tipo de lesión.                    |
+| description    | varchar | 700      |           | Descripción de la acción.                       |
 
 ---
 ### atbats
