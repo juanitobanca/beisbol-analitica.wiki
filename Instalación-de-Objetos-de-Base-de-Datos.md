@@ -9,24 +9,25 @@ Este documento describe la serie de pasos que un usuario debe seguir a fin de in
 
 ## <a id="terminal"></a>Instalación desde la Línea de Comandos.
 
-1. Entra a MySQL con el usuario `juanito`. Recuerda que si usas Windows, el comando a utilizar es `mysql.exe` y si utilizas Linux, el comando a utilizar es `mysql`:
+1. Entrar a MySQL con el usuario `juanito`. Si se esta utilizando el sistema operativo Windows, el comando a utilizar es `mysql.exe`, de lo contrario, si se estan utilizando los sistemas operativos MacOS o Linux, el comando a utilizar es `mysql`:
 ```
 mysql -ujuanito -pbanca
 ```
-2. Ejecuta el comando `source` sobre el archivo que deseas instalar. Repite este paso para cada archivo u objeto que desees instalar.
+2. Ejecutar el comando `source` sobre el archivo que deseas instalar. En caso de que el objeto que se desea instalar ya forme parte de la Base de Datos, este sera eliminado( al igual que sus datos, en caso de ser una tabla ) y posteriormente recreado.
 ```
 source direccionDelArchivo/nombreDelArchivo.sql;
 ```
+3. Repetir el paso 2 para cada archivo u objeto que se desee instalar. 
 
 ## <a id="workbench"></a>Instalación desde MySQL Workbench.
 
-1. Abre MySQL Workbench y conéctate a la Base de Datos.
-2. Haz click en File.
-3. Haz click en Open SQL Script.
-4. Da click en Execute( Relámpago amarillo ).
-5. Repite los pasos 2 a 4 para cada archivo u objeto que desees instalar.
+1. Abrir MySQL Workbench y conéctate a la Base de Datos.
+2. Hacer click en File.
+3. Hacer click en Open SQL Script.
+4. Dar click en Execute( Relámpago amarillo ). En caso de que el objeto que se desea instalar ya forme parte de la Base de Datos, este sera eliminado( al igual que sus datos, en caso de ser una tabla ) y posteriormente recreado.
+5. Repetir los pasos 2 a 4 para cada archivo u objeto que se desee instalar.
 
-Si no te ha quedado claro como instalar los objetos desde MySQL Workbench, te invitamos a seguir los pasos que se explican en el siguiente video:
+Si no ha quedado claro como instalar los objetos desde MySQL Workbench, se pueden seguir los pasos explicados en el siguiente video:
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/yIp_6VzH3eM/0.jpg "Instalar Objetos desde MySQL Workbench")](https://www.youtube.com/watch?v=yIp_6VzH3eM)
 
