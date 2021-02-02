@@ -23,7 +23,7 @@ mysql -ujuanito -pbanca
 ```
 USE baseball;
 ```
-3. Ejecuta el comando `call` para el procedimiento que desees.:
+3. Ejecuta el comando `call` para el procedimiento que desees:
 ```
 CALL rem_run_expectancy_matrix( 'majorLeagueId,seasonId,venueId', 0, 0, @insert_stmt );
 ```
