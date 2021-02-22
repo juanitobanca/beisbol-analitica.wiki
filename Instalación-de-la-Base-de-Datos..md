@@ -85,7 +85,7 @@ MySQL se reinicia automáticamente después del update con YUM.
 
 ## <a id="download-dump"></a>Descarga de `dump.sql`.
 
-El archivo `dump.sql` contiene dos partes: Instrucciones y Datos. Los Datos son toda la información que el equipo de Béisbol Analítica ha recaudado para las Ligas Invernales y Mexicanas. Las instrucciones son básicamente secuencias de comandos que MySQL puede comprender a fin de organizar los datos. Para descargar el fichero `dump.sql` da click [aquí](https://drive.google.com/file/d/1JVlT-JqOpyf2zxhSZWvOEVNKHXyF58Wk/view?usp=sharing).
+El archivo `dump.sql` contiene dos partes: Instrucciones y Datos. Los Datos son toda la información que el equipo de Béisbol Analítica ha recaudado para las Ligas Invernales y Mexicanas. Las instrucciones son básicamente secuencias de comandos que MySQL puede comprender a fin de organizar los datos. Para descargar el fichero `dump.sql` da click [aquí](https://drive.google.com/file/d/1fgDccfhCvVFEgjM03u8ELIqSNcjKW7qa/view?usp=sharing).
 
 ## <a id="install-database"></a>Instalación de la Base de Datos.
 
