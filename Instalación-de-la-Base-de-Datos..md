@@ -38,7 +38,7 @@ Para realizar la instalación de [MySQL 8.0 en MacOS](https://dev.mysql.com/doc/
 ### <a id="install-mysql-linux"></a>Instalación de MySQL Linux.
 Para realizar la instalación de [MySQL 8.0 en Linux](https://dev.mysql.com/doc/refman/8.0/en/linux-installation.html), se debe tener en cuenta la distribución y el administrador de paquetes de la misma. Las distribuciones anteriores a 20.04 cuentan en su repositorio con la versión 5.7, por lo que se recomienda agregar el repositorio de MySQL que ya tiene la versión 8.0 a la lista de fuentes del sistema antes de instalar. Para una distribución basada en Debian (como Ubuntu), los pasos se pueden consultar [aquí](https://ubunlog.com/mysql-8-base-datos-ubuntu/).
 
-En el video realizado por [Walter Rosero](https://www.youtube.com/watch?v=pKtEcgtwf_o) se explican los pasos para la instalación de MySQL 5.7 en Ubuntu, que es la versión por defecto que tiene el repositorio de esa distribución. Este video puede servir como guía durante el proceso de instalación una vez que se haya actualizado el repositorio o si está utilizando una versión igual o posterior a 20.04.
+En el video realizado por [Walter Rosero](https://www.youtube.com/watch?v=pKtEcgtwf_o) se explican los pasos para la instalación de MySQL 5.7 en Ubuntu 18.04 (Bionic Beaver), que es la versión por defecto que tiene el repositorio en esa distribución. Este video puede servir como guía durante el proceso de instalación una vez que se haya actualizado el repositorio o si está utilizando una versión igual o posterior a 20.04.
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/pKtEcgtwf_o/0.jpg "MySQL Server y MySQL Workbench en Ubutnu")](https://www.youtube.com/watch?v=pKtEcgtwf_o)
 
