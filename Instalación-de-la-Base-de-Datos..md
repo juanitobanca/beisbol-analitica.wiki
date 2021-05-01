@@ -4,7 +4,7 @@
     * [Instalación de MySQL 8.0 en Windows](#install-mysql-windows)
     * [Instalación de MySQL 8.0 en MacOS](#install-mysql-macos)
     * [Instalación de MySQL en Linux](#install-mysql-linux)
-3. [Descarga de `dump.sql`](#download-dump)
+3. [Descarga de la Base de Datos](#download-dump)
 4. [Instalación de la Base de Datos](#install-database)
     * [Instalación de la Base de Datos en Windows](#install-database-windows)
     * [Instalación de la Base de Datos en MacOS/Linux](#install-database-macos-linux)
@@ -82,13 +82,15 @@ MySQL se reinicia automáticamente después del update con YUM.
  mysql Ver 8.0.22 for Linux on x86_64 (MySQL Community Server - GPL)
 ```
 
-## <a id="download-dump"></a>Descarga de `dump.sql`.
+## <a id="download-dump"></a>Descarga de la Base de Datos.
 
-El archivo `dump.sql` contiene dos partes: Instrucciones y Datos. Los Datos son toda la información que el equipo de Béisbol Analítica ha recaudado para las Ligas Invernales y Mexicanas. Las instrucciones son básicamente secuencias de comandos que MySQL puede comprender a fin de organizar los datos. Para descargar el fichero `dump.sql` da click [aquí](https://drive.google.com/file/d/1fgDccfhCvVFEgjM03u8ELIqSNcjKW7qa/view?usp=sharing).
+Los Archivos de Bases de Datos( `major_league_baseball.sql` y `winter_and_mexican.sql` ) contienes dos partes: Instrucciones y Datos. Los Datos son toda la información que el equipo de Béisbol Analítica ha recaudado para las ligas. Las instrucciones son secuencias de comandos que MySQL puede comprender a fin de organizar los datos. Para descargar los ficheros `major_league_baseball.sql` y `winter_and_mexican.sql` da click en los siguientes enlaces:
+*  [Ligas Invernales y Mexicanas](https://drive.google.com/file/d/1z_Y1glb6d7y94BLI48yQ0WIklbAKR0yj/view?usp=sharing).
+*  [Liga Major de Baseball](https://drive.google.com/file/d/1XE7HNT5oXOBWH0yW4ArUnu8NEodceoUy/view?usp=sharing)
 
 ## <a id="install-database"></a>Instalación de la Base de Datos.
 
-Una vez que hayas instalado el gestor de bases de datos de MySQL y descargado el fichero `dump.sql` estás listo para instalar la Base de Datos. Sigue las instrucciones en el apartado de tu Sistema Operativo para llevar acabo la instalación:
+Una vez que hayas instalado el gestor de bases de datos de MySQL y descargado el fichero de base de datos que desees( `major_league_baseball.sql` o `winter_and_mexican.sql` o ambas ) estás listo para instalar la Base de Datos. Sigue las instrucciones en el apartado de tu Sistema Operativo para llevar acabo la instalación:
 * [Instalación de la Base de Datos en Windows.](#install-database-windows)
 * [Instalación de la Base de Datos en MacOS / Linux.](#install-database-macos-linux)
 
@@ -124,9 +126,9 @@ CREATE DATABASE baseball;
 ```
 USE baseball;
 ```
-9. Ejecuta el archivo `dump.sql`, recuerda que al hacerlo debes especificar la dirección dónde se encuentra el archivo:
+9. Ejecuta el archivo `major_league_baseball.sql` o `winter_and_mexican.sql`. Recuerda que al hacerlo debes especificar la dirección dónde se encuentra el archivo:
 ```
-source direccionDelArchivo/dump.sql;
+source direccionDelArchivo/major_league_baseball.sql;
 ```
 10. Confirma que en tu pantalla no se muestre ningún error y que puedes ejecutar consultas:
 ```
@@ -167,9 +169,9 @@ CREATE DATABASE baseball;
 ```
 USE baseball;
 ```
-9. Ejecuta el archivo `dump.sql`, recuerda que al hacerlo debes especificar la dirección dónde se encuentra el archivo:
+9. Ejecuta el archivo `major_league_baseball.sql` o `winter_and_mexican.sql`. Recuerda que al hacerlo debes especificar la dirección dónde se encuentra el archivo:
 ```
-source direccionDelArchivo/dump.sql;
+source direccionDelArchivo/winter_and_mexican.sql;
 ```
 10. Confirma que en tu pantalla no se muestre ningún error y que puedes ejecutar consultas:
 ```
