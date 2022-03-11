@@ -84,13 +84,11 @@ MySQL se reinicia automáticamente después del update con YUM.
 
 ## <a id="download-dump"></a>Descarga de la Base de Datos.
 
-Los Archivos de Bases de Datos( `major_league_baseball.sql` y `winter_and_mexican.sql` ) contienes dos partes: Instrucciones y Datos. Los Datos son toda la información que el equipo de Béisbol Analítica ha recaudado para las ligas. Las instrucciones son secuencias de comandos que MySQL puede comprender a fin de organizar los datos. Para descargar los ficheros `major_league_baseball.sql` y `winter_and_mexican.sql` da click en los siguientes enlaces:
-*  [Ligas Invernales y Mexicanas](https://drive.google.com/file/d/1RuUoSC9a6xhjHMKmuz_ti3NnXM4VkLMD/view?usp=sharing).
-*  [Liga Major de Baseball](https://drive.google.com/file/d/1XE7HNT5oXOBWH0yW4ArUnu8NEodceoUy/view?usp=sharing)
+El Archivos de Bases de Datos( `baseball.sql` ) contienen dos partes: Instrucciones y Datos. Los Datos son toda la información que el equipo de Béisbol Analítica ha recaudado para las ligas. Las instrucciones son secuencias de comandos que MySQL puede comprender a fin de organizar los datos. Para descargar el fichero `baseball.sql` da click [aqui](https://drive.google.com/file/d/1awE-DRyPgPO_V2A3FqhQjfXhMnxPy4Ey/view?usp=sharing).
 
 ## <a id="install-database"></a>Instalación de la Base de Datos.
 
-Una vez que hayas instalado el gestor de bases de datos de MySQL y descargado el fichero de base de datos que desees( `major_league_baseball.sql` o `winter_and_mexican.sql` o ambas ) estás listo para instalar la Base de Datos. Sigue las instrucciones en el apartado de tu Sistema Operativo para llevar acabo la instalación:
+Una vez que hayas instalado el gestor de bases de datos de MySQL y descargado el fichero de base de datos estás listo para instalar la Base de Datos. Sigue las instrucciones en el apartado de tu Sistema Operativo para llevar acabo la instalación:
 * [Instalación de la Base de Datos en Windows.](#install-database-windows)
 * [Instalación de la Base de Datos en MacOS / Linux.](#install-database-macos-linux)
 
@@ -126,9 +124,9 @@ CREATE DATABASE baseball;
 ```
 USE baseball;
 ```
-9. Ejecuta el archivo `major_league_baseball.sql` o `winter_and_mexican.sql`. Recuerda que al hacerlo debes especificar la dirección dónde se encuentra el archivo:
+9. Ejecuta el archivo `baseball.sql`. Recuerda que al hacerlo debes especificar la dirección dónde se encuentra el archivo:
 ```
-source direccionDelArchivo/major_league_baseball.sql;
+source direccionDelArchivo/baseball.sql;
 ```
 10. Confirma que en tu pantalla no se muestre ningún error y que puedes ejecutar consultas:
 ```
@@ -169,9 +167,9 @@ CREATE DATABASE baseball;
 ```
 USE baseball;
 ```
-9. Ejecuta el archivo `major_league_baseball.sql` o `winter_and_mexican.sql`. Recuerda que al hacerlo debes especificar la dirección dónde se encuentra el archivo:
+9. Ejecuta el archivo `baseball.sql`. Recuerda que al hacerlo debes especificar la dirección dónde se encuentra el archivo:
 ```
-source direccionDelArchivo/winter_and_mexican.sql;
+source direccionDelArchivo/baseball.sql;
 ```
 10. Confirma que en tu pantalla no se muestre ningún error y que puedes ejecutar consultas:
 ```
