@@ -16,6 +16,12 @@ SQLite es una base de datos relacional compatible con SQL. A diferencia de otros
 SQLite almacena sus datos en un solo archivo multiplataforma. Dado que no hay un servidor dedicado o un sistema de archivos especializado, "distribuir" SQLite es tan simple como adjuntar su biblioteca y crear un nuevo archivo normal.
 
 Mas información acerca de SQLite3 [aqui](https://diarioinforme.com/que-es-sqlite-y-por-que-es-tan-popular/).
+Para instalar SQLite3, revisa el siguiente [video](https://www.youtube.com/watch?v=X2r4Sky01lw).
 
 ## <a id="install-mysql2"></a>Descarga de la Base de Datos.
+
+Para descargar la base de datos, click [aqui](https://drive.google.com/file/d/1Rg5gYnH6o4EMThZM1Fc_AxwKqoRCTDdc/view?usp=sharing).
+
 ## <a id="install-mysql3"></a>Conexión a la Base de Datos.
+
+Para conectarse a la base de datos simplemente descarga [SQLiteStudio](https://sqlitestudio.pl/), agrega la base de datos y estas listo para utilizar Beisbol Analitica.
