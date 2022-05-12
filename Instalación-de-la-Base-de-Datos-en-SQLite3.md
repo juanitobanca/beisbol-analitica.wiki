@@ -15,7 +15,7 @@ SQLite es una base de datos relacional compatible con SQL. A diferencia de otros
 
 SQLite almacena sus datos en un solo archivo multiplataforma. Dado que no hay un servidor dedicado o un sistema de archivos especializado, "distribuir" SQLite es tan simple como adjuntar su biblioteca y crear un nuevo archivo normal.
 
-Mas información acerca de SQLite4 [aqui](https://diarioinforme.com/que-es-sqlite-y-por-que-es-tan-popular/).
+Mas información acerca de SQLite3 [aqui](https://diarioinforme.com/que-es-sqlite-y-por-que-es-tan-popular/).
 
 ## <a id="install-mysql2"></a>Descarga de la Base de Datos.
 ## <a id="install-mysql3"></a>Conexión a la Base de Datos.
